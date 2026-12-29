@@ -1,6 +1,6 @@
 # Proje Durumu — Kira Sözleşmesi Röntgeni
 
-> Son güncelleme: 2026-12-29
+> Son güncelleme: 2026-12-30
 > Kaynak plan: `PROJE_PLANI.md`
 > Durum, depodaki mevcut dosyalara göre işaretlenmiştir.
 
@@ -20,14 +20,14 @@
 
 ## Hafta 1: Problem ve veri
 
-- [ ] **5–10 kiracıyla görüşme yapıldı ve notları kaydedildi** — EKSİK
-  Tüm dosyalar (docs/, veri/, scripts/, README, git geçmişi) tarandı; görüşme notu, anket veya kiracı şikayet kaydı **hiçbir dosyada yok**. `veri/risk_tipleri.*` içindeki `sikayet_sikligi` alanı yalnızca tahmini bir önem derecesidir, gerçek görüşme verisi değildir. Görüşme özetleri için önerilen konum: `docs/kiraci_gorusmeleri.md` (anonim, kişisel veri içermeyen notlar).
+- [ ] **5–10 kiracıyla görüşme yapıldı ve notları kaydedildi** — BEKLİYOR
+  Şimdilik bekliyor; depoda görüşme notu, anket veya kiracı şikayet kaydı yok.
 - [x] **20–30 örnek sözleşme toplandı ve anonimleştirildi**
   `veri/ornek_sozlesmeler/` altında 25 adet `sozlesme_01.txt` … `sozlesme_25.txt` mevcut; kişisel veriler `[ADRES_GIZLENDI]`, `[TC_KIMLIK_NO]`, `[IBAN_GIZLENDI]` gibi yer tutucularla maskelenmiş. Anonimleştirme betiği: `scripts/anonimlestir.py`. Ayrıca sözleşme başına etiketler `veri/ornek_sozlesmeler/etiketler.csv` dosyasında (25 satır).
 - [x] **Kanun maddeleri indirildi ve en az 8 riskli madde tipi tanımlandı**
   `veri/mevzuat/tbk_kira_maddeleri.json` içinde 25 TBK maddesi özeti ve `veri/mevzuat/tbk_kaynak_bilgisi.md` kaynak notu var. `veri/risk_tipleri.json` / `.csv` ve `docs/risk_tipleri_tablosu.md` içinde **12 risk tipi** (R01–R12) tanımlı (hedef ≥ 8).
 - [x] **Hafta çıktısı: Veri klasörü, risk tipleri tablosu ve GitHub deposu**
-  `veri/`, `docs/risk_tipleri_tablosu.md` ve git deposu (main dalı, commit geçmişi mevcut) hazır. Doğrulama betiği: `scripts/veri_kontrol.py`. Not: `PROJE_PLANI.md` şu an untracked durumda; commit edilmeli.
+  `veri/`, `docs/risk_tipleri_tablosu.md` ve git deposu (main dalı) hazır. Doğrulama betiği: `scripts/veri_kontrol.py`. `PROJE_PLANI.md` ve tüm 1. Hafta dosyaları GitHub deposuna (main) commit edilip push edildi; `.venv` sanal ortamı ve `requirements.txt` paketleri kurulu.
 
 ## Hafta 2: Metin çıkarma
 
