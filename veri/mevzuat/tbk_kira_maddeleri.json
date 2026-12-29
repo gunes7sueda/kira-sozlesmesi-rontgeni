@@ -1,0 +1,177 @@
+[
+  {
+    "madde": "TBK m. 299",
+    "baslik": "Kira sözleşmesinin tanımı",
+    "kategori": "Genel Hükümler",
+    "ozet": "Kiraya veren bir şeyin kullanılmasını veya yararlanılmasını kiracıya bırakmayı, kiracı da buna karşılık kararlaştırılan kira bedelini ödemeyi üstlenir.",
+    "kaynak_url": "https://www.mevzuat.gov.tr/"
+  },
+  {
+    "madde": "TBK m. 301",
+    "baslik": "Teslim borcu",
+    "kategori": "Kiraya Verenin Borçları",
+    "ozet": "Kiraya veren, kiralananı sözleşmede amaçlanan kullanıma elverişli durumda teslim etmek ve sözleşme süresince bu durumda bulundurmakla yükümlüdür. Konut ve çatılı işyeri kiralarında kiracı aleyhine değiştirilemez.",
+    "kaynak_url": "https://www.mevzuat.gov.tr/"
+  },
+  {
+    "madde": "TBK m. 306",
+    "baslik": "Ayıbın giderilmesini isteme",
+    "kategori": "Ayıp Hükümleri",
+    "ozet": "Kiralananın sonradan ayıplı duruma gelmesi halinde kiracı ayıbın giderilmesini veya benzeriyle değiştirilmesini isteyebilir; haklı halde giderimi kiracı yapıp kiradan düşebilir.",
+    "kaynak_url": "https://www.mevzuat.gov.tr/"
+  },
+  {
+    "madde": "TBK m. 307",
+    "baslik": "Kira bedelinin indirilmesi",
+    "kategori": "Ayıp Hükümleri",
+    "ozet": "Kullanımı etkileyen ayıpların varlığında kiracı, ayıbın giderilmesine kadar kira bedelinden ayıpla orantılı indirim isteyebilir.",
+    "kaynak_url": "https://www.mevzuat.gov.tr/"
+  },
+  {
+    "madde": "TBK m. 316",
+    "baslik": "Özenle kullanma ve saygı gösterme borcu",
+    "kategori": "Kiracının Borçları",
+    "ozet": "Kiracı kiralananı sözleşmeye uygun özenle kullanmak ve komşulara saygı göstermekle yükümlüdür. Aykırılıkta konut ve çatılı işyerinde en az 30 gün yazılı ihtar verilir.",
+    "kaynak_url": "https://www.mevzuat.gov.tr/"
+  },
+  {
+    "madde": "TBK m. 317",
+    "baslik": "Temizlik ve bakım giderlerini ödeme borcu",
+    "kategori": "Kiracının Borçları",
+    "ozet": "Kiracı, kiralananın olağan kullanımı için gerekli temizlik ve bakım giderlerini ödemekle yükümlüdür. Esaslı/yapısal onarımlar bu kapsamda değildir.",
+    "kaynak_url": "https://www.mevzuat.gov.tr/"
+  },
+  {
+    "madde": "TBK m. 319",
+    "baslik": "Kiralananın gösterilmesine katlanma borcu",
+    "kategori": "Kiracının Borçları",
+    "ozet": "Kiraya veren, bakım/onarım veya satış/kiralama amacıyla kiralananı göstermek için uygun bir süre önce bildirmeli ve kiracının yararlarını gözetmelidir.",
+    "kaynak_url": "https://www.mevzuat.gov.tr/"
+  },
+  {
+    "madde": "TBK m. 321",
+    "baslik": "Kiralananda yenilik ve değişiklik yapılması",
+    "kategori": "Özel Durumlar",
+    "ozet": "Kiracı, kiraya verenin yazılı rızasıyla yenilik ve değişiklik yapabilir; aksine yazılı anlaşma yoksa değer artışı karşılığını isteyemez.",
+    "kaynak_url": "https://www.mevzuat.gov.tr/"
+  },
+  {
+    "madde": "TBK m. 322",
+    "baslik": "Alt kira ve kullanım hakkının devri",
+    "kategori": "Özel Durumlar",
+    "ozet": "Konut ve çatılı işyeri kiralarında kiracı, kiraya verenin yazılı rızası olmadıkça kiralananı başkasına kiralayamaz veya kullanım hakkını devredemez.",
+    "kaynak_url": "https://www.mevzuat.gov.tr/"
+  },
+  {
+    "madde": "TBK m. 325",
+    "baslik": "Sözleşmenin sona ermesinden önce geri verme (Erken tahliye)",
+    "kategori": "Sözleşmenin Sona Ermesi",
+    "ozet": "Erken tahliyede kiracının borçları kiralananın benzer koşullarla yeniden kiraya verilebileceği makul süreyle sınırlıdır. Yeni ve ödeme gücüne sahip kiracı bulunduğunda borç sona erer.",
+    "kaynak_url": "https://www.mevzuat.gov.tr/"
+  },
+  {
+    "madde": "TBK m. 327",
+    "baslik": "Sürenin geçmesi",
+    "kategori": "Genel Hükümler",
+    "ozet": "Genel kira hükümlerinde süre sonunda açık anlaşma olmadan ilişki sürdürülürse sözleşme belirsiz süreliye dönüşür. Konut ve çatılı işyerinde özel olarak TBK m. 347 uygulanır.",
+    "kaynak_url": "https://www.mevzuat.gov.tr/"
+  },
+  {
+    "madde": "TBK m. 329",
+    "baslik": "Taşınmaz kiralarında fesih bildirimi",
+    "kategori": "Genel Hükümler",
+    "ozet": "Belirsiz süreli taşınmaz kiralarında taraflar yerel adete göre veya altı aylık kira döneminin sonu için üç aylık fesih bildirim süresine uyarak feshedebilir.",
+    "kaynak_url": "https://www.mevzuat.gov.tr/"
+  },
+  {
+    "madde": "TBK m. 331",
+    "baslik": "Önemli sebeplerle fesih",
+    "kategori": "Olağanüstü Fesih",
+    "ozet": "Kira ilişkisinin devamını çekilmez hale getiren önemli sebeplerin varlığında taraflar yasal fesih bildirim süresine uyarak her zaman feshedebilir.",
+    "kaynak_url": "https://www.mevzuat.gov.tr/"
+  },
+  {
+    "madde": "TBK m. 334",
+    "baslik": "Kiralananın geri verilmesi (Olağan eskime)",
+    "kategori": "Sözleşmenin Sona Ermesi",
+    "ozet": "Kiracı kiralananı aldığı durumda geri vermekle yükümlüdür; ancak sözleşmeye uygun kullanımdan doğan eskime ve bozulmalardan sorumlu değildir.",
+    "kaynak_url": "https://www.mevzuat.gov.tr/"
+  },
+  {
+    "madde": "TBK m. 340",
+    "baslik": "Bağlantılı sözleşme yasağı",
+    "kategori": "Konut ve Çatılı İşyeri Kiraları",
+    "ozet": "Sözleşmenin kurulması veya sürdürülmesi, kiracının yararı olmaksızın kiralananın kullanımıyla doğrudan ilişkisi olmayan bir borca bağlanırsa o yan sözleşme geçersizdir.",
+    "kaynak_url": "https://www.mevzuat.gov.tr/"
+  },
+  {
+    "madde": "TBK m. 341",
+    "baslik": "Kullanma giderleri",
+    "kategori": "Konut ve Çatılı İşyeri Kiraları",
+    "ozet": "Konut ve çatılı işyeri kiralarında kiracı, aksine yerel adet veya anlaşma yoksa ısıtma, aydınlatma ve su gibi kullanma giderlerine katlanır.",
+    "kaynak_url": "https://www.mevzuat.gov.tr/"
+  },
+  {
+    "madde": "TBK m. 342",
+    "baslik": "Kiracının güvence (depozito) vermesi",
+    "kategori": "Konut ve Çatılı İşyeri Kiraları",
+    "ozet": "Güvence bedeli 3 aylık kira bedelini aşamaz. Para olarak verilen güvence kiraya verenin onayı olmadan çekilmemek üzere vadeli tasarruf hesabına yatırılır. Sözleşme bitiminden sonra 3 ay içinde dava/takip bildirimi yoksa banka kiracıya iade eder.",
+    "kaynak_url": "https://www.mevzuat.gov.tr/"
+  },
+  {
+    "madde": "TBK m. 344",
+    "baslik": "Kira bedelinin belirlenmesi (TÜFE sınırı)",
+    "kategori": "Konut ve Çatılı İşyeri Kiraları",
+    "ozet": "Yenilenen kira dönemlerinde artış oranı, bir önceki kira yılındaki TÜFE on iki aylık ortalamalara göre değişim oranını geçemez. Beş yıldan uzun süreli veya beş yıldan sonra yenilenen kiralarda emsal bedel de dikkate alınabilir.",
+    "kaynak_url": "https://www.mevzuat.gov.tr/"
+  },
+  {
+    "madde": "TBK m. 345",
+    "baslik": "Kira tespit davası süresi ve kararın etkisi",
+    "kategori": "Konut ve Çatılı İşyeri Kiraları",
+    "ozet": "Kira bedelinin belirlenmesi davası her zaman açılabilir; yeni dönemin başlangıcından en geç 30 gün önce açılır veya bildirim yapılırsa karar o dönemin başından itibaren etkili olur.",
+    "kaynak_url": "https://www.mevzuat.gov.tr/"
+  },
+  {
+    "madde": "TBK m. 346",
+    "baslik": "Kiracı aleyhine düzenleme yasağı",
+    "kategori": "Konut ve Çatılı İşyeri Kiraları",
+    "ozet": "Kiracıya kira bedeli ve yan giderler dışında başka bir ödeme yükümlülüğü getirilemez. Gecikmede ceza koşulu ödeneceği ve sonraki kira bedellerinin muaccel olacağına ilişkin anlaşmalar geçersizdir.",
+    "kaynak_url": "https://www.mevzuat.gov.tr/"
+  },
+  {
+    "madde": "TBK m. 347",
+    "baslik": "Bildirim yoluyla sona erme ve otomatik uzama",
+    "kategori": "Konut ve Çatılı İşyeri Kiraları",
+    "ozet": "Kiracı, belirli süreli sözleşme bitiminden en az 15 gün önce yazılı bildirimde bulunmazsa sözleşme aynı koşullarla 1 yıl uzar. Kiraya veren sürenin bitimine dayanarak feshedemez (10 yıllık uzama süresi sonunda 3 ay önceden bildirim hakkı hariç).",
+    "kaynak_url": "https://www.mevzuat.gov.tr/"
+  },
+  {
+    "madde": "TBK m. 350",
+    "baslik": "Kiraya verenden kaynaklanan sebeplerle dava",
+    "kategori": "Tahliye Sebepleri",
+    "ozet": "Gereksinim (konut/işyeri ihtiyacı), yeniden inşa veya imar sebebiyle kira sözleşmesi belirli koşullarda dava yoluyla sona erdirilebilir.",
+    "kaynak_url": "https://www.mevzuat.gov.tr/"
+  },
+  {
+    "madde": "TBK m. 352",
+    "baslik": "Kiracıdan kaynaklanan sebeplerle dava (Tahliye taahhüdü vb.)",
+    "kategori": "Tahliye Sebepleri",
+    "ozet": "Kiracı teslimden sonra belirli tarihte boşaltmayı yazılı üstlenmişse (tahliye taahhüdü), bir kira yılında iki haklı ihtar almışsa veya aynı ilçe sınırlarında oturmaya elverişli konutu varsa dava/icra yoluyla tahliye istenebilir.",
+    "kaynak_url": "https://www.mevzuat.gov.tr/"
+  },
+  {
+    "madde": "TBK m. 354",
+    "baslik": "Dava sebeplerinin sınırlılığı",
+    "kategori": "Tahliye Sebepleri",
+    "ozet": "Dava yoluyla kira sözleşmesinin sona erdirilmesine ilişkin hükümler kiracı aleyhine değiştirilemez.",
+    "kaynak_url": "https://www.mevzuat.gov.tr/"
+  },
+  {
+    "madde": "TBK m. 355",
+    "baslik": "Yeniden kiralama yasağı",
+    "kategori": "Tahliye Sebepleri",
+    "ozet": "Gereksinim amacıyla tahliye sağlanan taşınmaz, haklı sebep olmadan 3 yıl geçmedikçe eski kiracıdan başkasına kiralanamaz.",
+    "kaynak_url": "https://www.mevzuat.gov.tr/"
+  }
+]

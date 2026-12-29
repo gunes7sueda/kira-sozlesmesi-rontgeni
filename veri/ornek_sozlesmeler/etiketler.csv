@@ -1,0 +1,26 @@
+﻿dosya_adi,tasinmaz_turu,sehir,aylik_kira_tl,risk_sayisi,risk_kodlari,durum
+sozlesme_01.txt,Konut (2+1 Daire),İstanbul,28000,3,R01;R02;R03,Riskli
+sozlesme_02.txt,Konut (1+1 Öğrenci Evi),İzmir,16000,3,R01;R04;R05,Riskli
+sozlesme_03.txt,Konut (3+1 Aile Dairesi),Ankara,24000,3,R06;R07;R08,Riskli
+sozlesme_04.txt,Konut (2+1 Eşyalı),Manisa,17500,3,R02;R04;R11,Riskli
+sozlesme_05.txt,Konut (1+1 Stüdyo),Bursa,14500,3,R03;R09;R10,Riskli
+sozlesme_06.txt,Konut (Dengeli/Standart),Eskişehir,15000,0,YOK,Dengeli (Kontrol)
+sozlesme_07.txt,Çatılı İşyeri (Ofis),İstanbul,45000,3,R02;R03;R08,Riskli
+sozlesme_08.txt,Konut (2+1 Site İçi),Antalya,32000,3,R01;R05;R07,Riskli
+sozlesme_09.txt,Konut (3+1 Daire),Konya,18000,3,R04;R06;R12,Riskli
+sozlesme_10.txt,Konut (1+1 Eşyalı),Muğla,26000,3,R01;R08;R11,Riskli
+sozlesme_11.txt,Konut (Dengeli/Standart),Ankara,22000,0,YOK,Dengeli (Kontrol)
+sozlesme_12.txt,Konut (2+1 Daire),Adana,16500,3,R02;R05;R07,Riskli
+sozlesme_13.txt,Çatılı İşyeri (Dükkan),Manisa,30000,3,R03;R06;R12,Riskli
+sozlesme_14.txt,Konut (1+1 Öğrenci),Sakarya,13000,3,R01;R04;R09,Riskli
+sozlesme_15.txt,Konut (2+1 Daire),Trabzon,15500,3,R02;R05;R07,Riskli
+sozlesme_16.txt,Konut (3+1 Site İçi),Kocaeli,27000,3,R03;R08;R10,Riskli
+sozlesme_17.txt,Konut (Dengeli/Standart),İzmir,21000,0,YOK,Dengeli (Kontrol)
+sozlesme_18.txt,Konut (2+1 Eşyasız),Gaziantep,17000,3,R01;R06;R09,Riskli
+sozlesme_19.txt,Konut (1+1 Daire),Samsun,14000,3,R04;R05;R11,Riskli
+sozlesme_20.txt,Konut (3+1 Daire),İstanbul,39000,4,R02;R03;R04;R08,Riskli
+sozlesme_21.txt,Çatılı İşyeri (Atölye),Bursa,35000,3,R06;R07;R12,Riskli
+sozlesme_22.txt,Konut (2+1 Daire),Denizli,16000,3,R01;R02;R10,Riskli
+sozlesme_23.txt,Konut (Dengeli/Standart),Manisa,16000,0,YOK,Dengeli (Kontrol)
+sozlesme_24.txt,Konut (2+1 Eşyalı),Antalya,29500,3,R03;R05;R09,Riskli
+sozlesme_25.txt,Konut (3+1 Aile Dairesi),Mersin,20500,4,R01;R04;R07;R12,Riskli

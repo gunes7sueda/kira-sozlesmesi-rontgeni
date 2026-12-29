@@ -1,0 +1,34 @@
+KİRA SÖZLEŞMESİ (Anonimleştirilmiş Örnek #18)
+=======================================================
+Dairenin/Taşınmazın Bulunduğu İl: Gaziantep
+Taşınmazın Cinsi: Konut (2+1 Eşyasız)
+Açık Adres: [ADRES_GIZLENDI]
+Kiraya Veren Ad-Soyad: [KIRAYA_VEREN_AD]
+Kiraya Veren T.C. Kimlik No: [TC_KIMLIK_NO]
+Kiraya Veren Telefon / E-posta: [TELEFON] / [EPOSTA]
+Kiraya Veren IBAN: [IBAN_GIZLENDI]
+Kiracı Ad-Soyad: [KIRACI_AD]
+Kiracı T.C. Kimlik No: [TC_KIMLIK_NO]
+Kiracı Telefon / E-posta: [TELEFON] / [EPOSTA]
+Kira Başlangıç Tarihi: [BASLANGIC_TARIHI]
+Sözleşme Süresi: 1 Yıl
+Aylık Kira Bedeli: 17.000 TL
+Yıllık Kira Bedeli: 204.000 TL
+
+GENEL VE ÖZEL ŞARTLAR
+-------------------------------------------------------
+Madde 1 - Taraflar ve Konu: İşbu sözleşme ile [KIRAYA_VEREN_AD], yukarıda belirtilen taşınmazı [KIRACI_AD]'a belirtilen amaçla kiralamıştır.
+Madde 2 - Ödeme Şekli: Kira bedelleri her ayın 1'i ile 5'i arasında [IBAN_GIZLENDI] numaralı banka hesabına yatırılır.
+Madde 3 - Kullanım Amacı: Taşınmaz yalnızca sözleşmede belirtilen amaç doğrultusunda ve komşuluk hukukuna uygun özenle kullanılacaktır.
+Madde 4 - Depozito (Güvence Bedeli): Kiracı, 4 aylık kira bedeli tutarındaki güvence bedelini sözleşme imzalandığı gün kiraya verene elden nakit olarak teslim edecektir. Bu bedel herhangi bir banka hesabına yatırılmayacak ve faiz işletilmeyecektir.
+Madde 5 - Bakım ve Onarım: Kiralanan dairede ve binada meydana gelecek çatı onarımı, ana su/elektrik tesisatı değişimi, dış cephe mantolama ve kombi yenileme gibi tüm esaslı onarım ve demirbaş giderleri kiracı tarafından ödenecektir.
+Madde 6 - Süre Sonu ve Tahliye: İşbu 1 yıllık sözleşme süre bitiminde kendiliğinden sona erer ve uzamaz. Kiracı herhangi bir ihtara veya mahkeme kararına gerek olmaksızın süre bitiminde evi derhal boşaltacaktır.
+Madde 7 - Kira Artış Oranı: Yenilenen kira dönemlerinde artış oranı, TÜİK tarafından açıklanan bir önceki kira yılının 12 aylık TÜFE ortalamasını geçemez (TBK m. 344).
+Madde 8 - Aidat ve Kullanma Giderleri: Elektrik, su, doğalgaz ve rutin apartman kullanma aidatı kiracıya; binanın demirbaş ve sermaye giderleri kat malikine (kiraya verene) aittir (TBK m. 341).
+Madde 9 - Tahliye ve İade: Kiracı kiralananı teslim aldığı şekilde geri verir; sözleşmeye uygun olağan kullanımdan doğan eskime ve bozulmalardan sorumlu değildir (TBK m. 334).
+Madde 10 - Erken Tahliye: Süre bitiminden önce tahliye halinde kiracının sorumluluğu, taşınmazın benzer koşullarla yeniden kiraya verilebileceği makul süreyle sınırlıdır (TBK m. 325).
+
+İşbu sözleşme iki nüsha olarak düzenlenmiş ve taraflarca okunarak imza altına alınmıştır.
+Kiraya Veren İmza: [IMZA]        Kiracı İmza: [IMZA]
+
+NOT: Bu dosya 'Kira Sözleşmesi Röntgeni' projesi kapsamında oluşturulmuş anonimleştirilmiş test/şablon verisidir.
