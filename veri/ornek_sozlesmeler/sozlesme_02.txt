@@ -1,0 +1,35 @@
+KİRA SÖZLEŞMESİ (Anonimleştirilmiş Örnek #02)
+=======================================================
+Dairenin/Taşınmazın Bulunduğu İl: İzmir
+Taşınmazın Cinsi: Konut (1+1 Öğrenci Evi)
+Açık Adres: [ADRES_GIZLENDI]
+Kiraya Veren Ad-Soyad: [KIRAYA_VEREN_AD]
+Kiraya Veren T.C. Kimlik No: [TC_KIMLIK_NO]
+Kiraya Veren Telefon / E-posta: [TELEFON] / [EPOSTA]
+Kiraya Veren IBAN: [IBAN_GIZLENDI]
+Kiracı Ad-Soyad: [KIRACI_AD]
+Kiracı T.C. Kimlik No: [TC_KIMLIK_NO]
+Kiracı Telefon / E-posta: [TELEFON] / [EPOSTA]
+Kira Başlangıç Tarihi: [BASLANGIC_TARIHI]
+Sözleşme Süresi: 1 Yıl
+Aylık Kira Bedeli: 16.000 TL
+Yıllık Kira Bedeli: 192.000 TL
+
+GENEL VE ÖZEL ŞARTLAR
+-------------------------------------------------------
+Madde 1 - Taraflar ve Konu: İşbu sözleşme ile [KIRAYA_VEREN_AD], yukarıda belirtilen taşınmazı [KIRACI_AD]'a belirtilen amaçla kiralamıştır.
+Madde 2 - Ödeme Şekli: Kira bedelleri her ayın 1'i ile 5'i arasında [IBAN_GIZLENDI] numaralı banka hesabına yatırılır.
+Madde 3 - Kullanım Amacı: Taşınmaz yalnızca sözleşmede belirtilen amaç doğrultusunda ve komşuluk hukukuna uygun özenle kullanılacaktır.
+Madde 4 - Güvence Bedeli: Kiracı, 5 aylık kira bedeline eşit depozito ödeyecektir. Kiracı sözleşmeden herhangi bir nedenle vazgeçerse depozito irat kaydedilir ve iade edilmez.
+Madde 5 - Tahliye Taahhüdü: Kiracı, kira sözleşmesi ile aynı gün düzenlenmiş, düzenleme ve tahliye tarihi boş bırakılmış tahliye taahhütnamesini imzalayarak kiraya verene teslim etmiştir.
+Madde 6 - Boya-Badana ve Teslim: Kiracı taşınmazı boşaltırken oturma süresine bakılmaksızın tüm odaları sıfır boya-badana ve parke cilası yaptırarak teslim etmek zorundadır. Aksi halde depozitodan 30.000 TL kesilir.
+Madde 7 - Kira Artış Oranı: Yenilenen kira dönemlerinde artış oranı, TÜİK tarafından açıklanan bir önceki kira yılının 12 aylık TÜFE ortalamasını geçemez (TBK m. 344).
+Madde 8 - Bakım ve Onarım: Olağan kullanım kaynaklı küçük bakım ve temizlik giderleri kiracıya; yapısal, çatı, ana tesisat ve demirbaş niteliğindeki esaslı onarımlar kiraya verene aittir (TBK m. 301, m. 317).
+Madde 9 - Aidat ve Kullanma Giderleri: Elektrik, su, doğalgaz ve rutin apartman kullanma aidatı kiracıya; binanın demirbaş ve sermaye giderleri kat malikine (kiraya verene) aittir (TBK m. 341).
+Madde 10 - Sözleşmenin Uzaması: Kiracı, belirli süreli sözleşme bitiminden en az 15 gün önce yazılı bildirimde bulunmadıkça sözleşme aynı koşullarla 1 yıl uzamış sayılır (TBK m. 347).
+Madde 11 - Erken Tahliye: Süre bitiminden önce tahliye halinde kiracının sorumluluğu, taşınmazın benzer koşullarla yeniden kiraya verilebileceği makul süreyle sınırlıdır (TBK m. 325).
+
+İşbu sözleşme iki nüsha olarak düzenlenmiş ve taraflarca okunarak imza altına alınmıştır.
+Kiraya Veren İmza: [IMZA]        Kiracı İmza: [IMZA]
+
+NOT: Bu dosya 'Kira Sözleşmesi Röntgeni' projesi kapsamında oluşturulmuş anonimleştirilmiş test/şablon verisidir.

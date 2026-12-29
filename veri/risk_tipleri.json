@@ -1,0 +1,244 @@
+[
+  {
+    "id": "R01",
+    "kod": "ASIRI_DEPOZITO_VE_ELDEN_TESLIM",
+    "baslik": "Üç Aylık Sınırı Aşan veya Elden Alınan Depozito",
+    "tbk_maddesi": "TBK m. 342",
+    "risk_seviyesi": "Yüksek",
+    "sikayet_sikligi": "Çok Yüksek",
+    "aciklama": "Konut ve çatılı işyeri kiralarında güvence bedeli (depozito) 3 aylık kira bedelini aşamaz. Para olarak verilen güvence, kiraya verenin onayı olmadan çekilmemek üzere vadeli bir tasarruf hesabına yatırılmalıdır. Elden veya banka hesabı dışında verilen depozitolar iade aşamasında ispat sorunu yaratır.",
+    "ornek_riskli_ifade": "Kiracı, 4 aylık kira bedeli tutarında depozitoyu sözleşme imzalandığında kiraya verene elden nakit olarak teslim edecektir.",
+    "anahtar_kelimeler": [
+      "depozito",
+      "güvence bedeli",
+      "elden",
+      "nakit",
+      "4 aylık",
+      "5 aylık",
+      "6 aylık",
+      "vadeli hesap",
+      "iade edilmez"
+    ],
+    "oneri_notu": "Depozitonun en fazla 3 aylık kira ile sınırlandırılıp kiracı adına vadeli ortak/bloke tasarruf hesabına yatırılıp yatırılmadığı kontrol edilmelidir."
+  },
+  {
+    "id": "R02",
+    "kod": "TUFE_USTU_KIRA_ARTISI",
+    "baslik": "Yasal Sınırı (12 Aylık TÜFE Ort.) Aşan Kira Artış Şartı",
+    "tbk_maddesi": "TBK m. 344",
+    "risk_seviyesi": "Yüksek",
+    "sikayet_sikligi": "Çok Yüksek",
+    "aciklama": "Konut ve çatılı işyeri kiralarında yenilenen kira dönemlerinde yapılacak artış, bir önceki kira yılında TÜİK tarafından açıklanan 12 aylık TÜFE ortalamasındaki değişim oranını geçemez. Sabit yüksek oranlar (%60, %70 vb.), ÜFE ortalaması veya döviz/altın endeksli aşırı artış şartları yasal sınırı aşabilir.",
+    "ornek_riskli_ifade": "Her kira dönemi sonunda kira bedeli en az %65 oranında veya ÜFE+TÜFE ortalamasının 10 puan fazlası olarak artırılır.",
+    "anahtar_kelimeler": [
+      "kira artışı",
+      "artış oranı",
+      "TÜFE",
+      "ÜFE",
+      "TEFE",
+      "döviz",
+      "enflasyon",
+      "sabit artış",
+      "yüzde"
+    ],
+    "oneri_notu": "Artış hükmünün bir önceki kira yılındaki 12 aylık TÜFE ortalamasını aşmaması gerektiği (TBK m. 344) kontrol edilmelidir. (Not: %25 tavan uygulaması 1 Temmuz 2024'te sona ermiştir.)"
+  },
+  {
+    "id": "R03",
+    "kod": "CEZAI_SART_VE_MUACCELIYET",
+    "baslik": "Kiracı Aleyhine Cezai Şart ve Muacceliyet Kaydı",
+    "tbk_maddesi": "TBK m. 346",
+    "risk_seviyesi": "Yüksek",
+    "sikayet_sikligi": "Yüksek",
+    "aciklama": "Konut ve çatılı işyeri kiralarında kiracıya kira bedeli ve yan giderler dışında başka bir ödeme yükümlülüğü getirilemez. Özellikle kiranın geç ödenmesi halinde ceza koşulu (günlük ceza, sabit ceza) veya kalan tüm kira bedellerinin muaccel (tek seferde ödenir) olacağına dair kayıtlar kesin geçersizdir.",
+    "ornek_riskli_ifade": "Kira bedelinin 1 ay gecikmesi halinde sözleşme sonuna kadar olan tüm kiralar muaccel olur ve gecikilen her gün için 500 TL ceza ödenir.",
+    "anahtar_kelimeler": [
+      "cezai şart",
+      "ceza koşulu",
+      "muaccel",
+      "tüm kiralar",
+      "gecikme cezası",
+      "anahtar parası",
+      "hava parası",
+      "yenileme bedeli"
+    ],
+    "oneri_notu": "Sadece kira, yan giderler ve gecikme halinde yasal temerrüt faizi istenebilir; cezai şart ve muacceliyet maddeleri kontrol edilmelidir."
+  },
+  {
+    "id": "R04",
+    "kod": "BOS_TARIHLI_TAHLIYE_TAAHHUTNAMESI",
+    "baslik": "Sözleşme İle Aynı Gün veya Boş Tarihli Tahliye Taahhüdü",
+    "tbk_maddesi": "TBK m. 352/1",
+    "risk_seviyesi": "Yüksek",
+    "sikayet_sikligi": "Çok Yüksek",
+    "aciklama": "Tahliye taahhütnamesinin kiralananın tesliminden sonra verilmesi gerekir. Ancak Yargıtay içtihadına göre düzenleme ve tahliye tarihleri boş bırakılarak imzalanan taahhütlerde, kiraya verenin bu tarihleri sonradan doldurma yetkisi olduğu kabul edilebilmekte ve kiracı aleyhine ciddi tahliye riski doğabilmektedir.",
+    "ornek_riskli_ifade": "Kiracı, sözleşme ile eş zamanlı olarak tarih kısmı boş bırakılmış tahliye taahhütnamesini imzalayıp kiraya verene teslim etmeyi kabul eder.",
+    "anahtar_kelimeler": [
+      "tahliye taahhütnamesi",
+      "tahliye taahhüdü",
+      "boş tarih",
+      "boş taahhüt",
+      "kayıtsız şartsız tahliye",
+      "ihtarsız tahliye"
+    ],
+    "oneri_notu": "Sözleşmeye ekli veya eş zamanlı istenen boş tarihli tahliye taahhütnamesi imzalanmadan önce mutlaka hukuki kontrol yapılmalıdır."
+  },
+  {
+    "id": "R05",
+    "kod": "BOYA_BADANA_VE_OLAGAN_ESKIME",
+    "baslik": "Olağan Eskime ve Zorunlu Boya-Badana Kesintisi",
+    "tbk_maddesi": "TBK m. 334",
+    "risk_seviyesi": "Orta",
+    "sikayet_sikligi": "Çok Yüksek",
+    "aciklama": "TBK m. 334 uyarınca kiracı, sözleşmeye uygun kullanımdan doğan eskime ve bozulmalardan sorumlu tutulamaz. Ancak sözleşmeye 'ev her halükarda komple boyalı ve cilalı teslim edilecektir' gibi genel şartlar konulduğunda Yargıtay kararlarına göre bu şart ayrıca değerlendirilebilmekte ve depozito kesintisine yol açabilmektedir.",
+    "ornek_riskli_ifade": "Kiracı tahliye ederken oturma süresine bakılmaksızın tüm daireyi sıfır boya-badana yaptırarak teslim eder, aksi halde depozitodan 25.000 TL kesilir.",
+    "anahtar_kelimeler": [
+      "boya",
+      "badana",
+      "cila",
+      "eskime",
+      "yeniden boyama",
+      "depozitodan kesilir",
+      "sıfır gibi"
+    ],
+    "oneri_notu": "Giriş anındaki durum fotoğraf ve tutanakla belgelenmeli; olağan kullanımdan doğan eskimenin kiracıya yüklenip yüklenmediği kontrol edilmelidir."
+  },
+  {
+    "id": "R06",
+    "kod": "ESASLI_ONARIM_VE_DEMIRBAS_GIDERYUKU",
+    "baslik": "Esaslı Onarım ve Demirbaş Giderlerinin Kiracıya Yüklenmesi",
+    "tbk_maddesi": "TBK m. 301, m. 317",
+    "risk_seviyesi": "Orta",
+    "sikayet_sikligi": "Yüksek",
+    "aciklama": "Kiralananı kullanıma elverişli tutmak kiraya verenin borcudur (TBK m. 301). Kiracı yalnızca olağan kullanım için gerekli küçük temizlik ve bakım giderlerinden sorumludur (TBK m. 317). Çatı, ana tesisat, mantolama, asansör değişimi ve binanın demirbaş giderlerinin kiracıya yüklenmesi dengesiz ve riskli bir şarttır.",
+    "ornek_riskli_ifade": "Dairede veya binada çıkabilecek çatı, su/elektrik ana tesisatı, kombi değişimi ve tüm demirbaş giderleri kiracı tarafından ödenecektir.",
+    "anahtar_kelimeler": [
+      "demirbaş",
+      "esaslı onarım",
+      "çatı",
+      "ana tesisat",
+      "mantolama",
+      "asansör yenileme",
+      "kombi değişimi",
+      "her türlü tamirat"
+    ],
+    "oneri_notu": "Küçük bakım giderleri (kiracı) ile yapısal/esaslı onarım ve demirbaş giderleri (ev sahibi) arasındaki ayrımın net yazılı olup olmadığı kontrol edilmelidir."
+  },
+  {
+    "id": "R07",
+    "kod": "AIDAT_VE_YAN_GIDER_BELIRSIZLIGI",
+    "baslik": "Aidat ve Ortak Giderlerin Sınırsız Şekilde Kiracıya Bırakılması",
+    "tbk_maddesi": "TBK m. 341",
+    "risk_seviyesi": "Orta",
+    "sikayet_sikligi": "Yüksek",
+    "aciklama": "Konut ve çatılı işyeri kiralarında ısıtma, aydınlatma ve su gibi kullanma giderlerine kiracı katlanır. Ancak apartman/site yönetimince toplanan yatırım/demirbaş/özel aidat ek ödemelerinin (ek bütçe, dış cephe vb.) ayrım yapılmadan tamamen kiracıya yüklenmesi mağduriyete yol açmaktadır.",
+    "ornek_riskli_ifade": "Apartman/site yönetiminin alacağı normal veya olağanüstü tüm aidat, ek bütçe ve ortak gider kararlarını kiracı eksiksiz öder.",
+    "anahtar_kelimeler": [
+      "aidat",
+      "ortak gider",
+      "yan gider",
+      "ek bütçe",
+      "apartman gideri",
+      "site yönetimi",
+      "tüm giderler"
+    ],
+    "oneri_notu": "Rutin kullanma giderleri ile malikin sorumluluğundaki sermaye/demirbaş nitelikli site ek ödemelerinin net ayrılması önerilir."
+  },
+  {
+    "id": "R08",
+    "kod": "ERKEN_TAHLIYE_AGIR_TAZMINAT",
+    "baslik": "Erken Tahliyede Kalan Tüm Kiraların Ödenmesi Şartı",
+    "tbk_maddesi": "TBK m. 325, m. 346",
+    "risk_seviyesi": "Yüksek",
+    "sikayet_sikligi": "Yüksek",
+    "aciklama": "Kiracı süreden önce evi boşaltırsa, TBK m. 325 gereğince kalan tüm aylardan değil, yalnızca taşınmazın benzer koşullarla yeniden kiraya verilebileceği 'makul süre' (uygulamada çoğunlukla 2-3 ay) için sorumlu olur. Ayrıca ödeme gücüne sahip yeni bir kiracı bulduğunda borcu sona erer.",
+    "ornek_riskli_ifade": "Kiracı sözleşme bitiminden önce çıkarsa, sözleşme sonuna kadar kalan tüm ayların kira bedelini ve 3 aylık ek tazminatı defaten öder.",
+    "anahtar_kelimeler": [
+      "erken tahliye",
+      "süre bitiminden önce",
+      "kalan tüm aylar",
+      "fesih tazminatı",
+      "defaten",
+      "cayar ise"
+    ],
+    "oneri_notu": "Erken çıkış cezasının TBK m. 325'teki makul süre kuralı ve TBK m. 346 ile çelişip çelişmediği kontrol edilmelidir."
+  },
+  {
+    "id": "R09",
+    "kod": "KANUN_DISI_TAHLIYE_VE_UZAMA_KISITLAMASI",
+    "baslik": "Süre Sonunda Otomatik Tahliye / Uzama Hakkının Kaldırılması",
+    "tbk_maddesi": "TBK m. 347, m. 354",
+    "risk_seviyesi": "Yüksek",
+    "sikayet_sikligi": "Orta-Yüksek",
+    "aciklama": "Konut ve çatılı işyeri kiralarında belirli süreli sözleşmeler süre sonunda kendiliğinden bitmez; kiracı en az 15 gün önce yazılı bildirimde bulunmadıkça aynı koşullarla 1 yıl uzar (TBK m. 347). Dava yoluyla sona erme sebepleri kanunda sınırlı sayıdadır (TBK m. 354) ve kiracı aleyhine değiştirilemez.",
+    "ornek_riskli_ifade": "1 yıllık süre bitiminde sözleşme uzamaz, kiracı herhangi bir ihtara veya mahkeme kararına gerek olmaksızın evi derhal boşaltacaktır.",
+    "anahtar_kelimeler": [
+      "kendiliğinden sona erer",
+      "uzamaz",
+      "ihtarsız boşaltma",
+      "derhal tahliye",
+      "mahkeme kararına gerek kalmaksızın",
+      "otomatik tahliye"
+    ],
+    "oneri_notu": "TBK m. 347'deki otomatik uzama hakkı ve TBK m. 354'teki tahliye sebeplerinin sınırlılığı ile çelişen kayıtlar işaretlenmelidir."
+  },
+  {
+    "id": "R10",
+    "kod": "BAGLANTILI_SOZLESME_DAYATMASI",
+    "baslik": "Kirayla Doğrudan İlgisiz Yan Sözleşme veya Hizmet Dayatması",
+    "tbk_maddesi": "TBK m. 340",
+    "risk_seviyesi": "Orta",
+    "sikayet_sikligi": "Orta",
+    "aciklama": "Konut ve çatılı işyeri kiralarında sözleşmenin kurulması ya da sürdürülmesi, kiracının yararı olmaksızın, kiralananın kullanımıyla doğrudan ilişkisi olmayan bir borç altına girmesine (ör. kullanılmayan eşyayı yüksek bedelle satın alma, ilgisiz sigorta/hizmet) bağlanırsa bu bağlantılı sözleşme geçersizdir.",
+    "ornek_riskli_ifade": "Bu dairenin kiralanması şartı olarak kiracı, dairedeki eski koltuk takımını 90.000 TL bedelle satın almayı ve belirli sigorta şirketinden poliçe yaptırmayı kabul eder.",
+    "anahtar_kelimeler": [
+      "satın almayı kabul",
+      "devralma bedeli",
+      "zorunlu sigorta",
+      "zorunlu hizmet",
+      "ek sözleşme",
+      "şartı olarak"
+    ],
+    "oneri_notu": "Kiralananın kullanımıyla doğrudan ilişkisi olmayan zorunlu satın alma veya yan sözleşme şartları TBK m. 340 kapsamında kontrol edilmelidir."
+  },
+  {
+    "id": "R11",
+    "kod": "KISILIK_HAKKI_VE_HIZMET_KESME_TEHDIDI",
+    "baslik": "Önceden Bildirimsiz Eve Giriş veya Abonelik Kesme Yetkisi",
+    "tbk_maddesi": "TBK m. 301, m. 319",
+    "risk_seviyesi": "Yüksek",
+    "sikayet_sikligi": "Orta",
+    "aciklama": "Kiraya veren, kiralananı gösterme veya onarım gibi haklı durumlarda dahi uygun bir süre önce kiracıya bildirmek ve kiracının yararını gözetmek zorundadır. Ayrıca kira tartışmasında elektrik, su, doğalgaz gibi temel hizmetleri kesmek hem TBK m. 301'e hem de Türk Ceza Kanunu'na aykırı olabilir.",
+    "ornek_riskli_ifade": "Ev sahibi dilediği zaman yedek anahtarla daireye girip kontrol yapabilir; kiranın gecikmesi halinde elektrik ve su aboneliklerini kestirme hakkına sahiptir.",
+    "anahtar_kelimeler": [
+      "yedek anahtar",
+      "habersiz giriş",
+      "dilediği zaman kontrol",
+      "elektrik kes",
+      "suyu kes",
+      "doğalgaz kes",
+      "kapı kilidi"
+    ],
+    "oneri_notu": "Kiracının konut dokunulmazlığına ve temel hizmetlere erişimine müdahale eden hükümler yüksek risk olarak değerlendirilmelidir."
+  },
+  {
+    "id": "R12",
+    "kod": "IMAR_DEGISIKLIGI_DEGER_ARTISI_VE_DEVIR",
+    "baslik": "Yazılı Rıza Olmayan Tadilat Mahsubu ve Alt Kira Belirsizliği",
+    "tbk_maddesi": "TBK m. 321, m. 322",
+    "risk_seviyesi": "Düşük-Orta",
+    "sikayet_sikligi": "Orta",
+    "aciklama": "Kiracı, kiraya verenin yazılı rızasıyla yenilik ve değişiklik yapabilir; ancak aksine yazılı anlaşma yoksa sözleşme bitiminde ortaya çıkan değer artışının karşılığını isteyemez (TBK m. 321). Konut ve çatılı işyeri kiralarında kiraya verenin yazılı rızası olmadan alt kira veya devir yapılamaz (TBK m. 322).",
+    "ornek_riskli_ifade": "Kiracı daireye kendi imkanlarıyla yaptığı tüm kalıcı tadilatları (mutfak dolabı, parke) sözleşme sonunda kiradan düşemez ve hiçbir bedel talep edemez.",
+    "anahtar_kelimeler": [
+      "tadilat",
+      "yenilik",
+      "değer artışı",
+      "alt kira",
+      "devir",
+      "kiradan düşülemez",
+      "bedel talep edemez"
+    ],
+    "oneri_notu": "Kalıcı iyileştirme/tadilat bedellerinin kiradan düşülüp düşülmeyeceği ve oda/alt kira kuralları imzadan önce yazılı netleştirilmelidir."
+  }
+]
