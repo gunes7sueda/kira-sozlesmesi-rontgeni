@@ -20,8 +20,8 @@
 
 ## Hafta 1: Problem ve veri
 
-- [ ] **5–10 kiracıyla görüşme yapıldı ve notları kaydedildi**
-  Depoda görüşme notu / özet dosyası yok. (`docs/` klasöründe yalnızca `risk_tipleri_tablosu.md` var.)
+- [ ] **5–10 kiracıyla görüşme yapıldı ve notları kaydedildi** — EKSİK
+  Tüm dosyalar (docs/, veri/, scripts/, README, git geçmişi) tarandı; görüşme notu, anket veya kiracı şikayet kaydı **hiçbir dosyada yok**. `veri/risk_tipleri.*` içindeki `sikayet_sikligi` alanı yalnızca tahmini bir önem derecesidir, gerçek görüşme verisi değildir. Görüşme özetleri için önerilen konum: `docs/kiraci_gorusmeleri.md` (anonim, kişisel veri içermeyen notlar).
 - [x] **20–30 örnek sözleşme toplandı ve anonimleştirildi**
   `veri/ornek_sozlesmeler/` altında 25 adet `sozlesme_01.txt` … `sozlesme_25.txt` mevcut; kişisel veriler `[ADRES_GIZLENDI]`, `[TC_KIMLIK_NO]`, `[IBAN_GIZLENDI]` gibi yer tutucularla maskelenmiş. Anonimleştirme betiği: `scripts/anonimlestir.py`. Ayrıca sözleşme başına etiketler `veri/ornek_sozlesmeler/etiketler.csv` dosyasında (25 satır).
 - [x] **Kanun maddeleri indirildi ve en az 8 riskli madde tipi tanımlandı**
