@@ -1,0 +1,1183 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Türkiye Kiracı Şikâyetleri Analiz Raporu (43 Doğrulanmış Vaka)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    /* Utilitarian Deep Research · Answer-first compact hero · Official metrics -> Category chart -> Platform chart -> Thematic deep dives -> Full 43-case register -> Precedent rulings -> Academic literature -> Methodology/Gaps -> Sources · IBM Plex Sans + IBM Plex Mono · Crisp white #FFFFFF + cobalt #0F4C81 + amber #B45309 · 0px radius · Hero inline metric grid · Open canvas (0 cards) · Horizontal bar, breakdown bar, funnel SVG */
+
+    :root {
+      --paper: #FFFFFF;
+      --surface-band: #F4F6F9;
+      --ink: #0F172A;
+      --ink2: #1E293B;
+      --mute: #475569;
+      --hair: #CBD5E1;
+      --accent: #0F4C81;
+      --accent-text: #0A365C;
+      --accent-2: #B45309;
+      --accent-2-text: #78350F;
+      --pad-x: clamp(20px, 8vw, 96px);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      background: var(--paper);
+      color: var(--ink);
+      font-family: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+      font-size: 16px;
+      line-height: 1.62;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      margin: 0;
+      padding: 56px var(--pad-x) 84px;
+      background: var(--paper);
+      color: var(--ink);
+    }
+
+    a {
+      color: var(--accent-text);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      text-decoration-thickness: 1px;
+    }
+    a:hover {
+      color: var(--ink);
+      text-decoration-thickness: 2px;
+    }
+
+    .measure { max-width: 70ch; }
+
+    /* Hero */
+    .hero {
+      padding-bottom: 36px;
+      border-bottom: 2px solid var(--ink);
+    }
+
+    h1 {
+      margin: 0 0 18px;
+      font-size: clamp(32px, 4.2vw, 52px);
+      font-weight: 700;
+      line-height: 1.12;
+      letter-spacing: -0.025em;
+      text-wrap: pretty;
+      max-width: 28ch;
+      color: var(--ink);
+    }
+
+    .deck {
+      margin: 0 0 32px;
+      font-size: 18px;
+      line-height: 1.55;
+      color: var(--ink2);
+      max-width: 68ch;
+    }
+
+    .kpi-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 24px;
+      padding-top: 24px;
+      border-top: 1px solid var(--hair);
+    }
+
+    .kpi {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .kpi-num {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: clamp(26px, 3vw, 36px);
+      font-weight: 500;
+      line-height: 1.08;
+      color: var(--accent-text);
+      white-space: nowrap;
+    }
+
+    .kpi-num.warn { color: var(--accent-2-text); }
+
+    .kpi-label {
+      font-size: 13px;
+      line-height: 1.38;
+      color: var(--mute);
+    }
+
+    /* Sections */
+    .sec {
+      margin-top: 64px;
+    }
+
+    .sec-band {
+      margin-top: 64px;
+      margin-inline: calc(-1 * var(--pad-x));
+      padding: 48px var(--pad-x);
+      background: var(--surface-band);
+      border-top: 1px solid var(--hair);
+      border-bottom: 1px solid var(--hair);
+    }
+
+    h2 {
+      margin: 0 0 18px;
+      font-size: clamp(24px, 2.8vw, 32px);
+      font-weight: 700;
+      line-height: 1.2;
+      letter-spacing: -0.015em;
+      text-wrap: pretty;
+      color: var(--ink);
+    }
+
+    h3 {
+      margin: 28px 0 10px;
+      font-size: 19px;
+      font-weight: 600;
+      line-height: 1.3;
+      color: var(--ink);
+    }
+
+    p {
+      margin: 0 0 16px;
+      font-size: 16px;
+      color: var(--ink2);
+    }
+
+    ul, ol {
+      margin: 0 0 20px;
+      padding-left: 22px;
+      color: var(--ink2);
+    }
+
+    li {
+      margin-bottom: 8px;
+      line-height: 1.56;
+    }
+
+    .split {
+      display: grid;
+      grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+      gap: 32px;
+      align-items: start;
+    }
+
+    .split-head h2 {
+      margin-top: 0;
+    }
+
+    .cols-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 36px;
+      margin-top: 24px;
+    }
+
+    .cols-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 28px;
+      margin-top: 24px;
+    }
+
+    .open-item {
+      border-top: 1px solid var(--hair);
+      padding-top: 16px;
+    }
+
+    .open-item h3 {
+      margin: 0 0 8px;
+      font-size: 17px;
+      font-weight: 700;
+    }
+
+    .open-item p {
+      font-size: 15px;
+      margin-bottom: 10px;
+    }
+
+    .mono-stat {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--accent-text);
+      white-space: nowrap;
+    }
+
+    /* Pull quote / verdict */
+    .verdict-note {
+      margin: 28px 0;
+      padding: 4px 0 4px 20px;
+      border-left: 3px solid var(--accent);
+      font-size: 18px;
+      line-height: 1.5;
+      color: var(--ink);
+      max-width: 68ch;
+    }
+
+    /* Figures & SVGs */
+    figure {
+      margin: 32px 0;
+      padding: 0;
+    }
+
+    .fig-title {
+      margin: 0 0 12px;
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1.3;
+      color: var(--ink);
+      max-width: 64ch;
+    }
+
+    figure svg {
+      display: block;
+      width: 100%;
+      max-width: 720px;
+      height: auto;
+      overflow: visible;
+    }
+
+    figcaption {
+      margin-top: 10px;
+      font-size: 13px;
+      line-height: 1.45;
+      color: var(--mute);
+      max-width: 72ch;
+    }
+
+    .bar-row { cursor: pointer; transition: opacity 0.15s ease; }
+    .bar-row:hover { opacity: 0.82; }
+
+    /* Tables */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 24px 0 12px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+      line-height: 1.45;
+      text-align: left;
+    }
+
+    thead {
+      border-bottom: 2px solid var(--ink);
+    }
+
+    th {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--ink);
+      padding: 10px 12px 10px 0;
+      vertical-align: bottom;
+    }
+
+    td {
+      padding: 11px 12px 11px 0;
+      border-bottom: 1px solid var(--hair);
+      vertical-align: top;
+      color: var(--ink2);
+    }
+
+    td.num {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 12.5px;
+      white-space: nowrap;
+      color: var(--ink);
+    }
+
+    td.cat {
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .compact-table td {
+      padding: 9px 10px 9px 0;
+    }
+
+    /* Sources */
+    .sources-list {
+      columns: 2;
+      column-gap: 40px;
+      padding-left: 22px;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    .sources-list li {
+      break-inside: avoid;
+      margin-bottom: 10px;
+    }
+
+    @media screen and (max-width: 860px) {
+      .kpi-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .split { grid-template-columns: 1fr; gap: 16px; }
+      .cols-2, .cols-3 { grid-template-columns: 1fr; gap: 20px; }
+      .sources-list { columns: 1; }
+    }
+
+    @media print {
+      @page { size: A4; margin: 12mm 8mm; background: var(--paper, #fff); }
+      :root { --pad-x: 4mm; }
+      html, body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      body { margin: 0 !important; padding: 0 var(--pad-x) !important; }
+      *:not(.img-wrap) { overflow: visible !important; }
+      * { white-space: normal !important; }
+      section, .sec, .sec-s { margin-top: 32px !important; }
+      table { display: table !important; width: 100% !important; max-width: 100% !important; table-layout: auto !important; border-collapse: collapse; font-size: 12px; }
+      thead { display: table-header-group; }
+      tfoot { display: table-row-group; }
+      th, td { overflow-wrap: break-word; padding: 6px 8px !important; }
+      img, svg { max-width: 100% !important; max-height: 185mm; height: auto; }
+      pre, code { white-space: pre-wrap !important; overflow-wrap: break-word; }
+      tr, li, dt, dd, img, svg, figure, blockquote, pre, article, section > div > div, section > div:has(> h2:last-child, > h3:last-child) { break-inside: avoid; }
+      h1, h2, h3, h4, h5, h6, dt, :first-child:has(+ h2, + h3, + h4) { break-after: avoid; break-inside: avoid; }
+      p { orphans: 3; widows: 3; }
+      main > :last-child, section:last-child, ol:last-child, ul:last-child, li:last-child { margin-bottom: 0 !important; }
+    }
+  </style>
+</head>
+<body>
+<main>
+
+  <header class="hero">
+    <h1>Türkiye'de Kiracı Şikâyetleri Kira Artışı Kadar Aidat, Depozito ve Tahliye Baskısında Yoğunlaşıyor</h1>
+    <p class="deck">Şikayetvar, KiracıNotu, Reddit Türkiye, DonanımHaber Forum, Google Haritalar ve haberlere yansıyan sosyal medya kayıtlarından derlenen 43 doğrulanmış gerçek kiracı vakası, 1 Ocak 2027 itibarıyla resmi arabuluculuk istatistikleri, Yargıtay içtihatları ve DergiPark literatürüyle birlikte incelendi.</p>
+    <div class="kpi-strip">
+      <div class="kpi">
+        <span class="kpi-num">43</span>
+        <span class="kpi-label">Doğrulanmış gerçek kiracı vakası (6 kaynak kanalı)</span>
+      </div>
+      <div class="kpi">
+        <span class="kpi-num warn">443.679</span>
+        <span class="kpi-label">Zorunlu arabuluculuk dosyası (Kasım 2025 basın toplamı)</span>
+      </div>
+      <div class="kpi">
+        <span class="kpi-num">143.865</span>
+        <span class="kpi-label">Anlaşmayla sonuçlanan dosya (~%32,43 uzlaşma oranı)</span>
+      </div>
+      <div class="kpi">
+        <span class="kpi-num warn">127.676</span>
+        <span class="kpi-label">2024 yılı tahliye davası (2025 itibarıyla 125.000+)</span>
+      </div>
+    </div>
+  </header>
+
+  <section class="sec">
+    <div class="split">
+      <div class="split-head">
+        <h2>Tekil sorun değil, yapısal bir sözleşme ve yönetim krizi</h2>
+      </div>
+      <div>
+        <p class="measure">43 gerçek vakanın analizi, kiracıların şikâyetlerinin yalnızca aylık kira bedelinde düğümlenmediğini gösteriyor. Fiziksel kusur, ısıtma ve yalıtım sorunları (8 vaka; %18,6), fahiş kira artış talepleri (7 vaka; %16,3) ve şeffaf olmayan aidat/site yönetimi uygulamaları (7 vaka; %16,3) en yüksek frekansa sahip üç ana başlığı oluşturuyor. Bu üç başlığı, her biri 6'şar vaka (%14,0) ile depozito iadesi uyuşmazlıkları, tahliye taahhütnamesi baskısı ve kapora/emlakçı/senet mağduriyetleri izliyor.</p>
+        <p class="verdict-note">En kritik saha bulgusu, şikâyetlerin birbirini tetikleyen bir zincir olarak ilerlemesi: Sözleşme öncesi <strong>kapora veya boş taahhütname/senet</strong> riski, oturum sırasında <strong>fahiş aidat ve ısınma faturası</strong> yüküyle birleşiyor; kira yenileme döneminde <strong>yasal sınırın üzerindeki zam ve tahliye tehdidi</strong> devreye giriyor; çıkış anında ise <strong>depozito kesintisi veya güncellenmeyen iade tutarı</strong> süreci kapatıyor.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec-band">
+    <figure>
+      <p class="fig-title">43 doğrulanmış vaka yedi ana uyuşmazlık başlığına dengeli ancak yoğun biçimde dağılıyor</p>
+      <svg viewBox="0 0 720 400" width="100%" role="img" aria-label="Kategori bazlı 43 kiracı vakası dağılımı">
+        <!-- Axis baseline -->
+        <line x1="255" y1="24" x2="255" y2="352" stroke="#CBD5E1" stroke-width="1"/>
+        <!-- Gridlines -->
+        <line x1="355" y1="24" x2="355" y2="352" stroke="#CBD5E1" stroke-width="0.7" stroke-dasharray="3,3"/>
+        <line x1="455" y1="24" x2="455" y2="352" stroke="#CBD5E1" stroke-width="0.7" stroke-dasharray="3,3"/>
+        <line x1="555" y1="24" x2="555" y2="352" stroke="#CBD5E1" stroke-width="0.7" stroke-dasharray="3,3"/>
+        <line x1="655" y1="24" x2="655" y2="352" stroke="#CBD5E1" stroke-width="0.7" stroke-dasharray="3,3"/>
+
+        <!-- Bars (scale: 50px per vaka) -->
+        <g class="bar-row">
+          <title>Fiziksel Kusur, Küf ve Isınma: 8 vaka (%18,6)</title>
+          <text x="243" y="54" text-anchor="end" font-size="14" fill="#0F172A">Fiziksel kusur, küf ve ısınma</text>
+          <rect x="255" y="34" width="400" height="28" fill="#0F4C81"/>
+          <text x="665" y="54" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="500" fill="#0F172A">8 (%18,6)</text>
+        </g>
+
+        <g class="bar-row">
+          <title>Fahiş / Yasal Dışı Kira Artışı: 7 vaka (%16,3)</title>
+          <text x="243" y="100" text-anchor="end" font-size="14" fill="#0F172A">Fahiş / yasal dışı kira artışı</text>
+          <rect x="255" y="80" width="350" height="28" fill="#0F4C81"/>
+          <text x="615" y="100" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="500" fill="#0F172A">7 (%16,3)</text>
+        </g>
+
+        <g class="bar-row">
+          <title>Fahiş Aidat ve Site Yönetimi: 7 vaka (%16,3)</title>
+          <text x="243" y="146" text-anchor="end" font-size="14" fill="#0F172A">Fahiş aidat ve site yönetimi</text>
+          <rect x="255" y="126" width="350" height="28" fill="#0F4C81"/>
+          <text x="615" y="146" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="500" fill="#0F172A">7 (%16,3)</text>
+        </g>
+
+        <g class="bar-row">
+          <title>Depozito İadesi ve Kesinti: 6 vaka (%14,0)</title>
+          <text x="243" y="192" text-anchor="end" font-size="14" fill="#0F172A">Depozito iadesi ve kesinti</text>
+          <rect x="255" y="172" width="300" height="28" fill="#B45309"/>
+          <text x="565" y="192" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="500" fill="#0F172A">6 (%14,0)</text>
+        </g>
+
+        <g class="bar-row">
+          <title>Tahliye Baskısı ve Taahhütname: 6 vaka (%14,0)</title>
+          <text x="243" y="238" text-anchor="end" font-size="14" fill="#0F172A">Tahliye baskısı / taahhütname</text>
+          <rect x="255" y="218" width="300" height="28" fill="#B45309"/>
+          <text x="565" y="238" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="500" fill="#0F172A">6 (%14,0)</text>
+        </g>
+
+        <g class="bar-row">
+          <title>Kapora, Emlakçı ve Boş Senet: 6 vaka (%14,0)</title>
+          <text x="243" y="284" text-anchor="end" font-size="14" fill="#0F172A">Kapora, emlakçı ve boş senet</text>
+          <rect x="255" y="264" width="300" height="28" fill="#B45309"/>
+          <text x="565" y="284" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="500" fill="#0F172A">6 (%14,0)</text>
+        </g>
+
+        <g class="bar-row">
+          <title>Taciz, Şiddet ve Çift Kira: 3 vaka (%7,0)</title>
+          <text x="243" y="330" text-anchor="end" font-size="14" fill="#0F172A">Taciz, şiddet ve çift kira</text>
+          <rect x="255" y="310" width="150" height="28" fill="#475569"/>
+          <text x="415" y="330" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="500" fill="#0F172A">3 (%7,0)</text>
+        </g>
+
+        <!-- X-axis ticks -->
+        <text x="255" y="376" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" fill="#475569">0</text>
+        <text x="355" y="376" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" fill="#475569">2</text>
+        <text x="455" y="376" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" fill="#475569">4</text>
+        <text x="555" y="376" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" fill="#475569">6</text>
+        <text x="655" y="376" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" fill="#475569">8</text>
+        <text x="455" y="396" text-anchor="middle" font-size="12" fill="#475569">Doğrulanmış gerçek vaka sayısı (toplam N = 43)</text>
+      </svg>
+      <figcaption>Mavi çubuklar en sık tekrarlanan üç ana şikâyet kümesini (toplam 22 vaka; %51,2), kehribar çubuklar sözleşme ve çıkış teminat krizlerini (18 vaka; %41,9) göstermektedir. Yuvarlamadan kaynaklı toplam %100,2'dir. Kaynak: Şikayetvar, KiracıNotu, Reddit Türkiye, DonanımHaber, Google Haritalar ve haber kayıtları.</figcaption>
+    </figure>
+  </section>
+
+  <section class="sec">
+    <h2>Her platform farklı bir şikâyet katmanını görünür kılıyor</h2>
+    <p class="measure">Kaynaklar arasında belirgin bir uzmanlaşma görülüyor. <strong>Şikayetvar</strong> (16 vaka), belirli tutar ve tarih içeren kurumsal krizlerde—özellikle TOKİ/Emlak Yönetim aidat ve ısınma faturaları, emlakçı kapora transferleri ve mülk yönetim şirketi depozito gecikmelerinde—en net kanıtları sunuyor. <strong>Reddit Türkiye</strong> (11 vaka; 8 <code>r/hukuk</code>, 3 <code>r/Turkey</code>), tahliye taahhütnamesi, boş senet, küf masrafı ve mobbing gibi hukuki ve kişisel gerilimleri ayrıntılarıyla açığa çıkarıyor. <strong>Google Haritalar</strong> (7 vaka) ise ilanlarda gizlenen yapısal kusurları (su sızıntısı, sıfır ses izolasyonu, böcek sorunu) ve büyük sitelerdeki 8.000–20.000 TL bandındaki aidat tepkilerini yakalıyor.</p>
+
+    <figure>
+      <p class="fig-title">Şikayetvar ve Reddit Türkiye, doğrulanan 43 vakanın %62,8'ini tek başına oluşturuyor</p>
+      <svg viewBox="0 0 720 310" width="100%" role="img" aria-label="Kaynak platformlara göre 43 vakanın dağılımı">
+        <line x1="210" y1="20" x2="210" y2="262" stroke="#CBD5E1" stroke-width="1"/>
+        <line x1="322" y1="20" x2="322" y2="262" stroke="#CBD5E1" stroke-width="0.7" stroke-dasharray="3,3"/>
+        <line x1="434" y1="20" x2="434" y2="262" stroke="#CBD5E1" stroke-width="0.7" stroke-dasharray="3,3"/>
+        <line x1="546" y1="20" x2="546" y2="262" stroke="#CBD5E1" stroke-width="0.7" stroke-dasharray="3,3"/>
+
+        <!-- scale: 22.4px per case (16 * 22.4 = 358.4) -->
+        <g class="bar-row">
+          <title>Şikayetvar: 16 vaka (%37,2)</title>
+          <text x="198" y="45" text-anchor="end" font-size="14" fill="#0F172A">Şikayetvar</text>
+          <rect x="210" y="26" width="358" height="26" fill="#0F4C81"/>
+          <text x="578" y="45" font-family="IBM Plex Mono, monospace" font-size="13" fill="#0F172A">16 (%37,2)</text>
+        </g>
+
+        <g class="bar-row">
+          <title>Reddit Türkiye (r/hukuk + r/Turkey): 11 vaka (%25,6)</title>
+          <text x="198" y="85" text-anchor="end" font-size="14" fill="#0F172A">Reddit Türkiye</text>
+          <rect x="210" y="66" width="246" height="26" fill="#0F4C81"/>
+          <text x="466" y="85" font-family="IBM Plex Mono, monospace" font-size="13" fill="#0F172A">11 (%25,6)</text>
+        </g>
+
+        <g class="bar-row">
+          <title>Google Haritalar: 7 vaka (%16,3)</title>
+          <text x="198" y="125" text-anchor="end" font-size="14" fill="#0F172A">Google Haritalar</text>
+          <rect x="210" y="106" width="157" height="26" fill="#334155"/>
+          <text x="377" y="125" font-family="IBM Plex Mono, monospace" font-size="13" fill="#0F172A">7 (%16,3)</text>
+        </g>
+
+        <g class="bar-row">
+          <title>KiracıNotu: 3 vaka (%7,0)</title>
+          <text x="198" y="165" text-anchor="end" font-size="14" fill="#0F172A">KiracıNotu</text>
+          <rect x="210" y="146" width="67" height="26" fill="#B45309"/>
+          <text x="287" y="165" font-family="IBM Plex Mono, monospace" font-size="13" fill="#0F172A">3 (%7,0)</text>
+        </g>
+
+        <g class="bar-row">
+          <title>DonanımHaber Forum: 3 vaka (%7,0)</title>
+          <text x="198" y="205" text-anchor="end" font-size="14" fill="#0F172A">DonanımHaber Forum</text>
+          <rect x="210" y="186" width="67" height="26" fill="#B45309"/>
+          <text x="287" y="205" font-family="IBM Plex Mono, monospace" font-size="13" fill="#0F172A">3 (%7,0)</text>
+        </g>
+
+        <g class="bar-row">
+          <title>Sosyal Medya / Haber Kayıtları: 3 vaka (%7,0)</title>
+          <text x="198" y="245" text-anchor="end" font-size="14" fill="#0F172A">Haber / sosyal medya</text>
+          <rect x="210" y="226" width="67" height="26" fill="#64748B"/>
+          <text x="287" y="245" font-family="IBM Plex Mono, monospace" font-size="13" fill="#0F172A">3 (%7,0)</text>
+        </g>
+
+        <text x="210" y="286" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" fill="#475569">0</text>
+        <text x="322" y="286" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" fill="#475569">5</text>
+        <text x="434" y="286" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" fill="#475569">10</text>
+        <text x="546" y="286" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" fill="#475569">15</text>
+        <text x="410" y="305" text-anchor="middle" font-size="12" fill="#475569">Doğrulanmış vaka sayısı (N = 43)</text>
+      </svg>
+      <figcaption>Doğrudan X (Twitter) gönderileri, Ekşi Sözlük entry'leri ve KiralıYorum harita kayıtları arama/tarama kısıtlarına takıldığı için sosyal medya boyutu Milliyet/İHA, Mynet/DHA ve Haberler.com'a yansıyan gerçek vakalarla desteklenmiştir.</figcaption>
+    </figure>
+  </section>
+
+  <section class="sec">
+    <h2>Kiracıları en çok yıpratan altı somut problem örüntüsü</h2>
+    <div class="cols-3">
+      <div class="open-item">
+        <h3>Fiziksel kusur ve fatura şoku</h3>
+        <span class="mono-stat">8 vaka · 3.465–13.189 TL fatura</span>
+        <p>TOKİ/Emlak Yönetim sitelerinde kapalı vana veya çalışmayan peteklere rağmen binlerce liralık ısınma faturası kesilirken, lüks siteler ve öğrenci yurtlarında yağmur sızıntısı, rutubet/küf, sıfır ses izolasyonu ve böcek baskını şikâyetleri öne çıkıyor.</p>
+      </div>
+      <div class="open-item">
+        <h3>Yasal sınırı aşan kira artışı</h3>
+        <span class="mono-stat">7 vaka · %100 ile %967 arası</span>
+        <p>Gerek %25 tavan döneminde gerekse sonrasında ev sahiplerinin %100–%300 zam talep ettiği, kısmi elden ödeme dayattığı veya %100 gönüllü teklifi dahi reddettiği vakalar görülüyor.</p>
+      </div>
+      <div class="open-item">
+        <h3>Şeffaf olmayan aidat zamları</h3>
+        <span class="mono-stat">7 vaka · 1.180–20.000 TL bandı</span>
+        <p>Sosyal konutlarda %46–%54,5 artışlarla 1.180–1.873 TL'ye çıkan aidatlar ve lüks sitelerde 8.000–20.000 TL'ye ulaşan bedeller, gider kalemi açıklanmaması ve WhatsApp üzerinden alınan kararlarla birleşiyor.</p>
+      </div>
+      <div class="open-item">
+        <h3>Depozitonun erimesi ve gecikmesi</h3>
+        <span class="mono-stat">6 vaka · 27.000–128.000 TL</span>
+        <p>En sık görülen iki taktik: depozitoyu hiç iade etmeyip iletişimi kesmek (ör. 128.000 TL, 53+ gün gecikme) veya döviz/güncel kira karşılığı yerine yıllar önceki nominal tutardan geri ödemek (ör. 850 € yerine 3.000 TL).</p>
+      </div>
+      <div class="open-item">
+        <h3>Tahliye taahhütnamesi tuzağı</h3>
+        <span class="mono-stat">6 vaka · Sözleşme öncesi baskı</span>
+        <p>Özellikle 2024–2026 döneminde boş veya tarihsiz tahliye taahhütnamesi imzalatılması yaygın bir giriş şartına dönüşmüş durumda; zam reddedildiğinde taahhütname icra tehdidine dönüştürülüyor.</p>
+      </div>
+      <div class="open-item">
+        <h3>Kapora ve boş senet riski</h3>
+        <span class="mono-stat">6 vaka · 22.500–69.500 TL</span>
+        <p>Sözleşmesiz EFT kapora gönderimi sonrası aynı dairenin iki kişiye kiralanması, yüksek USD/Findeks şartları ve özellikle öğrenci apartları ile iş yerlerinde sözleşme bitmesine rağmen iade edilmeyen senetlerin icraya verilmesi dikkat çekiyor.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec-band">
+    <h2>Zorunlu arabuluculuk dosyaların üçte birini çözebildi</h2>
+    <p class="measure">Eylül 2023'te yürürlüğe giren dava öncesi zorunlu arabuluculuk uygulaması uyuşmazlıkların mahkeme yükünü tamamen eritmedi. Adalet Bakanlığı verilerine atıfla Kasım 2025'te basına yansıyan toplamda <strong>443.679</strong> kira arabuluculuk dosyasının yalnızca <strong>143.865'i (%32,43)</strong> anlaşmayla sonuçlandı; geriye kalan yaklaşık <strong>299.814 dosya (%67,57)</strong> uzlaşmazlık veya devam eden süreçte kaldı. Yargı tarafında ise tahliye davaları 2024'te <strong>127.676</strong>'ya ulaştı; 2025 itibarıyla mahkemelerdeki kiralananın tahliyesi dosyalarının yine <strong>125 bini</strong> aştığı bildirildi.</p>
+
+    <figure>
+      <p class="fig-title">Arabuluculukta her 3 dosyadan 2'si anlaşma olmadan mahkeme riskine taşınıyor</p>
+      <svg viewBox="0 0 720 185" width="100%" role="img" aria-label="443.679 kira arabuluculuk dosyasının anlaşma oranı">
+        <!-- Full width stacked bar representing 443,679 files (width 640px) -->
+        <text x="20" y="34" font-size="14" font-weight="600" fill="#0F172A">Kira uyuşmazlıklarında zorunlu arabuluculuk (toplam 443.679 dosya)</text>
+
+        <g class="bar-row">
+          <title>Anlaşmayla sonuçlanan: 143.865 dosya (%32,43)</title>
+          <rect x="20" y="48" width="208" height="46" fill="#0F4C81"/>
+          <text x="124" y="76" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="500" fill="#FFFFFF">143.865 (%32,4)</text>
+        </g>
+
+        <g class="bar-row">
+          <title>Anlaşma sağlanamayan / kalan: 299.814 dosya (%67,57)</title>
+          <rect x="228" y="48" width="432" height="46" fill="#B45309"/>
+          <text x="444" y="76" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="500" fill="#FFFFFF">299.814 (%67,6)</text>
+        </g>
+
+        <!-- Labels below -->
+        <rect x="20" y="114" width="12" height="12" fill="#0F4C81"/>
+        <text x="38" y="125" font-size="13" fill="#0F172A">Anlaşmayla sonuçlanan (143.865)</text>
+
+        <rect x="290" y="114" width="12" height="12" fill="#B45309"/>
+        <text x="308" y="125" font-size="13" fill="#0F172A">Anlaşma sağlanamayan / diğer (299.814)</text>
+
+        <text x="20" y="160" font-family="IBM Plex Mono, monospace" font-size="12" fill="#475569">Karşılaştırma: 2024 tahliye davaları = 127.676 · 2025 tahliye dosyaları = 125.000+</text>
+      </svg>
+      <figcaption>Not: 443.679 ve 143.865 sayıları BirGün (27.11.2025) ve Kısa Dalga (27.11.2025) haberlerinden alınmıştır; 299.814 farkı aritmetik olarak hesaplanmıştır. Doğrudan Adalet Bakanlığı birincil bültenine erişilemediği için dönem başlangıcı (Ocak 2023 vs. Eylül 2023) resmi PDF ile ayrıca teyit edilmelidir.</figcaption>
+    </figure>
+  </section>
+
+  <section class="sec">
+    <h2>43 doğrulanmış gerçek kiracı şikâyeti kaydı</h2>
+    <p class="measure">Aşağıdaki tablo, doğrudan arama ve sayfa doğrulamasıyla derlenen 43 farklı kiracı / site-yurt sakini vakasını kronolojik değil kategori gruplamasıyla bir arada sunar. Kullanıcı adı platform politikası gereği gizlenen veya arama kesitinde görünmeyen kayıtlarda tahmin yapılmamış, <em>Anonim / Belirtilmemiş</em> ifadesi kullanılmıştır.</p>
+
+    <div class="table-wrap">
+      <table class="compact-table">
+        <thead>
+          <tr>
+            <th>No</th>
+            <th>Platform</th>
+            <th>Hesap / Tarih / Konum</th>
+            <th>Kategori</th>
+            <th>Tutar / Oran</th>
+            <th>Somut Olay Özeti</th>
+            <th>Kaynak</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Fiziksel Kusur (8) -->
+          <tr>
+            <td class="num">01</td>
+            <td>Şikayetvar</td>
+            <td>Ökkeş · 2026-12-26<br>Hatay / Payas TOKİ</td>
+            <td class="cat">Fiziksel kusur / ısınma</td>
+            <td class="num">3.465,08 TL</td>
+            <td>Vanalar kapalı olduğu ve kullanılmadığı hâlde yüksek ısınma/sıcak su faturası çıkarıldı; sorun 13 aydır sürüyor.</td>
+            <td><a href="https://www.sikayetvar.com/emlak-yonetim/emlak-yonetimden-kapali-vanalar-icin-yuksek-isinma-faturasi-iptali-talebi" target="_blank" rel="noopener noreferrer">İncele</a></td>
+          </tr>
+          <tr>
+            <td class="num">02</td>
+            <td>Şikayetvar</td>
+            <td>Mehmet · 2026-12-04<br>Kayseri / Hacılar TOKİ</td>
+            <td class="cat">Fiziksel kusur / ısınma</td>
+            <td class="num">13.189,59 TL</td>
+            <td>Kaloriferler 15 Ekim'de yanmaya başladığı hâlde yüksek fatura geldi; bir petek çalışmıyor, tamir ekibi gelmiyor.</td>
+            <td><a href="https://www.sikayetvar.com/emlak-yonetim/asiri-isinma-faturasi-ve-calismayan-petekler-icin-acil-cozum-talebi" target="_blank" rel="noopener noreferrer">İncele</a></td>
+          </tr>
+          <tr>
+            <td class="num">03</td>
+            <td>KiracıNotu</td>
+            <td>Anonim · Tarih yok<br>Sakarya / Serdivan</td>
+            <td class="cat">Fiziksel kusur / rutubet</td>
+            <td class="num">Risk 4.8/10</td>
+            <td>Ev sahibinin rutubet konusunda doğru beyanda bulunmadığı, evin hava almadığı ve kışın pencere açmak zorunda kalındığı bildirildi.</td>
+            <td><a href="https://kiracinotu.com/" target="_blank" rel="noopener noreferrer">İncele</a></td>
+          </tr>
+          <tr>
+            <td class="num">04</td>
+            <td>KiracıNotu</td>
+            <td>Anonim · Tarih yok<br>İstanbul / Kadıköy</td>
+            <td class="cat">Fiziksel kusur / yalıtım</td>
+            <td class="num">Risk 7.6/10</td>
+            <td>Nuhoğlu Sitesi'nde duvarların ince olması nedeniyle konuşma, TV ve müzik sesinin daireler arası yoğun biçimde geçtiği belirtildi.</td>
+            <td><a href="https://kiracinotu.com/" target="_blank" rel="noopener noreferrer">İncele</a></td>
+          </tr>
+          <tr>
+            <td class="num">05</td>
+            <td>Reddit r/hukuk</td>
+            <td>Belirtilmemiş · 2026-04-23<br>Belirtilmemiş</td>
+            <td class="cat">Fiziksel kusur / tesisat</td>
+            <td class="num">Belirtilmemiş</td>
+            <td>Üst kat kiracılarının su tesisatı arızası nedeniyle alt kattaki kiracının tuvaletine su aktığı ve dairenin zarar gördüğü paylaşıldı.</td>
+            <td><a href="https://www.reddit.com/r/hukuk/comments/1st3drj/%C3%BCst_kat%C4%B1n_tesisat_probleminin_benim_daireme_zarar/" target="_blank" rel="noopener noreferrer">İncele</a></td>
+          </tr>
+          <tr>
+            <td class="num">06</td>
+            <td>Reddit r/hukuk</td>
+            <td>Belirtilmemiş · 2025-02-01<br>Belirtilmemiş</td>
+            <td class="cat">Fiziksel kusur / küf</td>
+            <td class="num">Boya fişi</td>
+            <td>Duvarları küf tutan kiralık evi kendi imkânlarıyla boyayan kiracı, masrafın kiradan düşülüp düşülemeyeceğini sordu.</td>
+            <td><a href="https://www.reddit.com/r/hukuk/comments/1if46mv/kirada_oturuyoruz_evin_duvarlar%C4%B1_k%C3%BCf_tutmu%C5%9Ftu/" target="_blank" rel="noopener noreferrer">İncele</a></td>
+          </tr>
+          <tr>
+            <td class="num">07</td>
+            <td>Google Haritalar</td>
+            <td>Anonim · ~2024-01<br>İstanbul / Zeytinburnu</td>
+            <td class="cat">Fiziksel kusur / yalıtım</td>
+            <td class="num">1,5 yıl oturum</td>
+            <td>Büyükyalı İstanbul'da yağmurda salon penceresinden içeri su aktığı ve daireler arası ses izolasyonu bulunmadığı yazıldı.</td>
+            <td><a href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x14cabb8269dde2d9:0x1811a1654547a4f6?entry=gemini&utm_source=gemini&utm_campaign=gem-default" target="_blank" rel="noopener noreferrer">İncele</a></td>
+          </tr>
+          <tr>
+            <td class="num">08</td>
+            <td>Google Haritalar</td>
+            <td>Anonim · ~2026-01<br>İstanbul / Avcılar</td>
+            <td class="cat">Fiziksel kusur / hijyen</td>
+            <td class="num">3 ay kalış</td>
+            <td>Kutlu Kız Öğrenci Yurdu Apart'ta böcek baskını ve yan bina yıkımında çatının yarısının zarar görmesi nedeniyle acil ayrılış yaşandı.</td>
+            <td><a href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x14caa1af6791b22f:0xcfe2bc1641ddfef5?entry=gemini&utm_source=gemini&utm_campaign=gem-default" target="_blank" rel="noopener noreferrer">İncele</a></td>
+          </tr>
+
+          <!-- Fahiş Kira Artışı (7) -->
+          <tr>
+            <td class="num">09</td>
+            <td>Şikayetvar</td>
+            <td>Süleyman · 2024-10-21<br>Belirtilmemiş</td>
+            <td class="cat">Fahiş kira artışı</td>
+            <td class="num">3.000→9.000 TL</td>
+            <td>%200 zam isteyen ev sahibi yazılı sözleşmeye yanaşmadı; 1.500 TL'nin bankaya kalanının elden ödenmesini, yoksa tahliyeyi dayattı.</td>
+            <td><a href="https://www.sikayetvar.com/cumhurbaskanligi/kira-zammi" target="_blank" rel="noopener noreferrer">İncele</a></td>
+          </tr>
+          <tr>
+            <td class="num">10</td>
+            <td>Şikayetvar</td>
+            <td>Şengül · 2024-05-31<br>Kastamonu</td>
+            <td class="cat">Fahiş kira artışı</td>
+            <td class="num">1.500→6.000 TL</td>
+            <td>2. yılını dolduran 1+1 daire kiracısından yasal %25 sınırına rağmen %300 zam talep edildi.</td>
+            <td><a href="https://www.sikayetvar.com/cumhurbaskanligi/kira-zammi" target="_blank" rel="noopener noreferrer">İncele</a></td>
+          </tr>
+          <tr>
+            <td class="num">11</td>
+            <td>KiracıNotu</td>
+            <td>Anonim · Tarih yok<br>Kocaeli / Gebze</td>
+            <td class="cat">Fahiş kira artışı</td>
+            <td class="num">%967 artış</td>
+            <td>Tatlıkuyu'da ömrünü dolduran demirbaş bedelinin kiracıya ödetilmek istendiği ve boyasız alınan evin boyalı istendiği bildirildi.</td>
+            <td><a href="https://kiracinotu.com/" target="_blank" rel="noopener noreferrer">İncele</a></td>
+          </tr>
+          <tr>
+            <td class="num">12</td>
+            <td>Reddit r/hukuk</td>
+            <td>Belirtilmemiş · 2025-02-22<br>Belirtilmemiş</td>
+            <td class="cat">Fahiş kira artışı</td>
+            <td class="num">%100 talep</td>
+            <td>3. yılını dolduran kiracıdan yasal TÜFE oranı yerine %100 kira artışı istendi.</td>
+            <td><a href="https://www.reddit.com/r/hukuk/comments/1ivmxyj/kira_zamm%C4%B1_konusunda_anla%C5%9Fmazl%C4%B1k/" target="_blank" rel="noopener noreferrer">İncele</a></td>
+          </tr>
+          <tr>
+            <td class="num">13</td>
+            <td>Reddit r/Turkey</td>
+            <td>Belirtilmemiş · 2024-04-28<br>Ankara</td>
+            <td class="cat">Fahiş kira artışı</td>
+            <td class="num">5.000→10.000 TL</td>
+            <td>6 yıllık kiracının gönüllü %100 zam teklifi bile ev sahibi tarafından yetersiz bulunarak tepkiyle karşılandı.</td>
+            <td><a href="https://www.reddit.com/r/Turkey/comments/1cfbvev/100_2_kat_kira_zamm%C4%B1n%C4%B1_be%C4%9Fenmeyen_ev_sahibine_ne/" target="_blank" rel="noopener noreferrer">İncele</a></td>
+          </tr>
+          <tr>
+            <td class="num">14</td>
+            <td>Reddit r/Turkey</td>
+            <td>Belirtilmemiş · 2023-08-07<br>Belirtilmemiş</td>
+            <td class="cat">Fahiş kira artışı</td>
+            <td class="num">%300 talep</td>
+            <td>3.500 TL kira için %25 yasal zam yerine %300 zam istendi ve önceki tahliye taahhütnamesiyle dava tehdidi yapıldı.</td>
+            <td><a href="https://www.reddit.com/r/Turkey/comments/15kmznp/tahliye_davalar%C4%B1_hakk%C4%B1nda/" target="_blank" rel="noopener noreferrer">İncele</a></td>
+          </tr>
+          <tr>
+            <td class="num">15</td>
+            <td>DonanımHaber</td>
+            <td>Belirtilmemiş · 2025-08-01<br>Belirtilmemiş</td>
+            <td class="cat">Fahiş kira artışı</td>
+            <td class="num">36.000 TL talep</td>
+            <td>Ev sahibinin "hakkım" diyerek zam döneminde 36.000 TL talep etmesi üzerine kiracı yasal hakkını sordu.</td>
+            <td><a href="https://forum.donanimhaber.com/kira-zam-orani-hakkinda--161836706" target="_blank" rel="noopener noreferrer">İncele</a></td>
+          </tr>
+
+          <!-- Fahiş Aidat ve Site Yönetimi (7) -->
+          <tr>
+            <td class="num">16</td>
+            <td>Şikayetvar</td>
+            <td>Ali · 2026-01-14<br>İstanbul / Tuzla TOKİ</td>
+            <td class="cat">Aidat / site yönetimi</td>
+            <td class="num">810→1.180 TL</td>
+            <td>Aidat ~%46 artırıldı; "huzur hakkı, kredi kartı faiz gideri, vidanjör" gibi kalemler açıklama yapılmadan 12 ay sabit yansıtıldı.</td>
+            <td><a href="https://www.sikayetvar.com/toki/toki-aidatta-fahis-artis" target="_blank" rel="noopener noreferrer">İncele</a></td>
+          </tr>
+          <tr>
+            <td class="num">17</td>
+            <td>Şikayetvar</td>
+            <td>Ülkü · 2026-12-01<br>Edirne / Keşan TOKİ</td>
+            <td class="cat">Aidat / site yönetimi</td>
+            <td class="num">1.754–1.873 TL</td>
+            <td>Şeffaf bütçe paylaşılmadan yüksek aidat belirlendi; su sızıntısı, asansör ve ısınma arızaları Temmuz'dan beri giderilmedi.</td>
+            <td><a href="https://www.sikayetvar.com/emlak-yonetim/toki-kesan-yeni-mahalleda-seffaflik-eksikligi-fahis-aidat-artisi-ve-surekli-teknik-sorunlar" target="_blank" rel="noopener noreferrer">İncele</a></td>
+          </tr>
+          <tr>
+            <td class="num">18</td>
+            <td>Şikayetvar</td>
+            <td>Senturk · 2026-12-29<br>Adana / TOKİ Çamlık</td>
+            <td class="cat">Aidat / site yönetimi</td>
+            <td class="num">1.100→1.700 TL</td>
+            <td>2027 aidatı +50 TL işçi tazminatıyla ~%54,5 artırıldı; karar WhatsApp üzerinden duyuruldu.</td>
+            <td><a href="https://www.sikayetvar.com/toki-camlik-sitesi-yonetimi-adana/aidat-artisi-2027-icin-1650-tlye-cikti-asiri-yuksek-ucretin-yeniden-gozden-gecirilmesi-gerekiyor" target="_blank" rel="noopener noreferrer">İncele</a></td>
+          </tr>
+          <tr>
+            <td class="num">19</td>
+            <td>Google Haritalar</td>
+            <td>Anonim · ~2026-10<br>İstanbul / Başakşehir</td>
+            <td class="cat">Aidat / site yönetimi</td>
+            <td class="num">20.000 TL aidat</td>
+            <td>Mall of Istanbul High Residence'ta keyfi aidat artışı ve gecikmede su/elektrik kesintisi bildirildi.</td>
+            <td><a href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x14caa500ea592103:0x7a01525daa2c28bc?entry=gemini&utm_source=gemini&utm_campaign=gem-default" target="_blank" rel="noopener noreferrer">İncele</a></td>
+          </tr>
+          <tr>
+            <td class="num">20</td>
+            <td>Google Haritalar</td>
+            <td>Anonim · ~2026-01<br>İstanbul / Beylikdüzü</td>
+            <td class="cat">Aidat / site yönetimi</td>
+            <td class="num">8.000 TL (3+1)</td>
+            <td>Deniz İstanbul'da vaat edilen sosyal kulüp alanları aidattan çıkarılıp ayrıca ücretli hâle getirildi.</td>
+            <td><a href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x14b55fe2282ec981:0xc32cb713844c997e?entry=gemini&utm_source=gemini&utm_campaign=gem-default" target="_blank" rel="noopener noreferrer">İncele</a></td>
+          </tr>
+          <tr>
+            <td class="num">21</td>
+            <td>Google Haritalar</td>
+            <td>Anonim · ~2025-01<br>Antalya / Muratpaşa</td>
+            <td class="cat">Aidat / site yönetimi</td>
+            <td class="num">3 kat artış</td>
+            <td>APSAY Site Yönetimi'nde aidat 3 kat arttı; boru/asansör arızasında yönetim sorumluluk almayıp sakin numaralarını engelledi.</td>
+            <td><a href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x14c39ab9e71af917:0xeb237bc9224464f9?entry=gemini&utm_source=gemini&utm_campaign=gem-default" target="_blank" rel="noopener noreferrer">İncele</a></td>
+          </tr>
+          <tr>
+            <td class="num">22</td>
+            <td>Google Haritalar</td>
+            <td>Anonim · ~2026-03<br>Ankara / Çankaya</td>
+            <td class="cat">Aidat / site yönetimi</td>
+            <td class="num">Belirtilmemiş</td>
+            <td>Teona Ümitköy / Ekositem Site Yönetimi'nde aidat ve cezalarda şeffaflık olmadığı, yazılı karar paylaşılmadığı bildirildi.</td>
+            <td><a href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x14d3374cb4714a25:0xa21a484dfe940277?entry=gemini&utm_source=gemini&utm_campaign=gem-default" target="_blank" rel="noopener noreferrer">İncele</a></td>
+          </tr>
+
+          <!-- Depozito İadesi (6) -->
+          <tr>
+            <td class="num">23</td>
+            <td>Şikayetvar</td>
+            <td>Hakan · 2026-07-17<br>İstanbul / Ataşehir</td>
+            <td class="cat">Depozito iadesi</td>
+            <td class="num">27.000 TL</td>
+            <td>Workinton ofis hasarsız boşaltıldığı hâlde 1,5 yıl önceki depozito güncel kira bedeli üzerinden değil ilk tutardan iade edildi.</td>
+            <td><a href="https://www.sikayetvar.com/workinton/depozito-iadesi-guncel-kira-bedeline-gore-yeniden-hesaplanmali" target="_blank" rel="noopener noreferrer">İncele</a></td>
+          </tr>
+          <tr>
+            <td class="num">24</td>
+            <td>Şikayetvar</td>
+            <td>Cenk · 2026-12-17<br>Rendrea</td>
+            <td class="cat">Depozito iadesi</td>
+            <td class="num">~53 gün bekleme</td>
+            <td>Erken çıkışta 3 aylık peşin kira kesildiği hâlde anahtar tesliminden bu yana depozito iade tarihi verilmiyor ve telefonlara çıkılmıyor.</td>
+            <td><a href="https://www.sikayetvar.com/rendrea/depozito-iadesinde-surekli-iletisimsizlik-ve-kira-ucretinin-geri-odenmesi-talebi" target="_blank" rel="noopener noreferrer">İncele</a></td>
+          </tr>
+          <tr>
+            <td class="num">25</td>
+            <td>Şikayetvar</td>
+            <td>Mirkan · 2026-12-10<br>İstanbul / Kağıthane</td>
+            <td class="cat">Depozito iadesi</td>
+            <td class="num">128.000 TL</td>
+            <td>Rendrea'da 6 Ekim'de boşaltılan evin depozitosu, sözleşme bitiş tarihi 10 Aralık geçmesine rağmen iade edilmedi.</td>
+            <td><a href="https://www.sikayetvar.com/rendrea/depozito-iadesinde-surekli-iletisimsizlik-ve-kira-ucretinin-geri-odenmesi-talebi" target="_blank" rel="noopener noreferrer">İncele</a></td>
+          </tr>
+          <tr>
+            <td class="num">26</td>
+            <td>Reddit r/hukuk</td>
+            <td>Belirtilmemiş · 2026-12-08<br>Belirtilmemiş</td>
+            <td class="cat">Depozito iadesi</td>
+            <td class="num">3.000 / 14.900 TL</td>
+            <td>Ev sahibi depozitoyu iade etmeyip mesajları yanıtsız bırakıyor; sözleşmedeki 3.000 TL yerine güncel kira (14.900 TL) talebi tartışıldı.</td>
+            <td><a href="https://www.reddit.com/r/hukuk/comments/1yg31uw/depozitomu_vermiyor_mesajlara_cevap_bile_vermiyor/" target="_blank" rel="noopener noreferrer">İncele</a></td>
+          </tr>
+          <tr>
+            <td class="num">27</td>
+            <td>DonanımHaber</td>
+            <td>Belirtilmemiş · 2020-06-19<br>Belirtilmemiş</td>
+            <td class="cat">Depozito iadesi</td>
+            <td class="num">Belirtilmemiş</td>
+            <td>Depozito iade edilmeyince kiracının eve zarar vererek çıkması sonrası karşılıklı dava tehdidi doğdu.</td>
+            <td><a href="https://forum.donanimhaber.com/ev-sahibi-depozito-vermedi--144125873" target="_blank" rel="noopener noreferrer">İncele</a></td>
+          </tr>
+          <tr>
+            <td class="num">28</td>
+            <td>Haberler.com</td>
+            <td>Sosyal Medya · 2022-07-12<br>Belirtilmemiş</td>
+            <td class="cat">Depozito iadesi</td>
+            <td class="num">850 € → 3.000 TL</td>
+            <td>4.000→9.000 TL anlaşmazlığı sonrası çıkarılan kiracının 850 € depozitosu güncel 17.000 TL yerine eski kurdan (3,5 TL) ödendi.</td>
+            <td><a href="https://www.haberler.com/ekonomi/evden-cikarttigi-kiracisinin-euro-cinsinden-15073741-haberi/" target="_blank" rel="noopener noreferrer">İncele</a></td>
+          </tr>
+
+          <!-- Tahliye Baskısı / Taahhütname (6) -->
+          <tr>
+            <td class="num">29</td>
+            <td>Şikayetvar</td>
+            <td>Çisem · 2024-07-10<br>Antalya</td>
+            <td class="cat">Tahliye / taahhütname</td>
+            <td class="num">%100+ zam</td>
+            <td>Taahhütname imzalatmadan ev kiralanmadığı, yıl sonunda %100 üzeri zam reddedilince tahliyeye zorlanıldığı aktarıldı.</td>
+            <td><a href="https://www.sikayetvar.com/cumhurbaskanligi/kira-zammi" target="_blank" rel="noopener noreferrer">İncele</a></td>
+          </tr>
+          <tr>
+            <td class="num">30</td>
+            <td>Şikayetvar</td>
+            <td>Buse · 20 Temmuz (yıl yok)<br>Ankara / RE/MAX Master 2</td>
+            <td class="cat">Tahliye / taahhütname</td>
+            <td class="num">Tarihsiz belge</td>
+            <td>Daireyi beğenip aynı gün sözleşme imzalayacak kiracı adayından sözleşme öncesi tarihsiz tahliye taahhütnamesi istendi.</td>
+            <td><a href="https://www.sikayetvar.com/remax/remax-danismaninin-yanlis-yonlendirmesi-tahliye-taahhutnamesi-gecersiz-ve-250-bin-tl-talep" target="_blank" rel="noopener noreferrer">İncele</a></td>
+          </tr>
+          <tr>
+            <td class="num">31</td>
+            <td>Reddit r/hukuk</td>
+            <td>Belirtilmemiş · 2026-08-21<br>Belirtilmemiş</td>
+            <td class="cat">Tahliye / taahhütname</td>
+            <td class="num">Boş kâğıt</td>
+            <td>Ev arayan kullanıcı, görüştüğü neredeyse tüm ev sahibi ve emlakçıların boş kâğıda tahliye taahhüdü imzalatmak istediğini yazdı.</td>
+            <td><a href="https://www.reddit.com/r/hukuk/comments/1vulq8a/ev_kiralarken_bo%C5%9F_k%C3%A2%C4%9F%C4%B1da_tahliye_taahh%C3%BCtnamesi/" target="_blank" rel="noopener noreferrer">İncele</a></td>
+          </tr>
+          <tr>
+            <td class="num">32</td>
+            <td>Reddit r/hukuk</td>
+            <td>Belirtilmemiş · 2026-05-11<br>Belirtilmemiş</td>
+            <td class="cat">Tahliye / taahhütname</td>
+            <td class="num">6.500 TL ilk kira</td>
+            <td>Anne ve oğlunun kiraladığı dairede her yıl zam bahanesiyle baskı kurulup tahliye talebi açıldı.</td>
+            <td><a href="https://www.reddit.com/r/hukuk/comments/1t9orvi/trajikomik_tahliye_talebi/" target="_blank" rel="noopener noreferrer">İncele</a></td>
+          </tr>
+          <tr>
+            <td class="num">33</td>
+            <td>DonanımHaber</td>
+            <td>Guest-8D6CF6554 / @KlavYE@ · 2024-10-19</td>
+            <td class="cat">Tahliye / taahhütname</td>
+            <td class="num">18.000 TL vekâlet</td>
+            <td>5.000→10.000 TL zam tartışması ve 18.000 TL avukat masrafıyla noter/tahliye taahhütnamesi süreci paylaşıldı.</td>
+            <td><a href="https://forum.donanimhaber.com/yillik-kira-zam-artisinda-yardim--159815792" target="_blank" rel="noopener noreferrer">İncele</a></td>
+          </tr>
+          <tr>
+            <td class="num">34</td>
+            <td>Mynet / DHA</td>
+            <td>M. Mahmut &amp; A. Doğruyol · 2025-05-05 · Antalya / Kepez</td>
+            <td class="cat">Tahliye / taahhütname</td>
+            <td class="num">%50 zam teklifi</td>
+            <td>4 yıllık kiracı çift %50 zam teklif etmesine rağmen girişte içeriği açıklanmadan imzalatılan taahhütnameyle eşyalarıyla tahliye edildi.</td>
+            <td><a href="https://finans.mynet.com/haber/detay/emlak/boylesi-seytanin-aklina-gelmez-evi-kiralarken-tahliye-taahhutnamesini-de-imzalatmislar-yuksek-kira-talebi-karsilanmayinca-kapi-disari-etti/502973/" target="_blank" rel="noopener noreferrer">İncele</a></td>
+          </tr>
+
+          <!-- Kapora / Emlakçı / Boş Senet (6) -->
+          <tr>
+            <td class="num">35</td>
+            <td>Şikayetvar</td>
+            <td>Şeyda · 2026-08-24<br>Ankara / Pursaklar</td>
+            <td class="cat">Kapora / emlakçı</td>
+            <td class="num">38.000 TL</td>
+            <td>Volkan Sarıyıldız Emlak'a kapora gönderildi; aynı dairenin iki kişiye kiralanıp kiracının 1 ay oyalandığı bildirildi.</td>
+            <td><a href="https://www.sikayetvar.com/sahibinden/emlakci/kapora" target="_blank" rel="noopener noreferrer">İncele</a></td>
+          </tr>
+          <tr>
+            <td class="num">36</td>
+            <td>Şikayetvar</td>
+            <td>Handan · 2026-06-11<br>Sahibinden ilanı</td>
+            <td class="cat">Kapora / emlakçı</td>
+            <td class="num">22.500 TL (EFT)</td>
+            <td>"Adına koyalım" denilerek emlakçı IBAN'ına 22.500 TL EFT kapora gönderildi ve iade alınamadı.</td>
+            <td><a href="https://www.sikayetvar.com/sahibinden/emlakci/kapora" target="_blank" rel="noopener noreferrer">İncele</a></td>
+          </tr>
+          <tr>
+            <td class="num">37</td>
+            <td>Şikayetvar</td>
+            <td>Hilal · 2025-07-19<br>Defne Yatırım</td>
+            <td class="cat">Kapora / emlakçı</td>
+            <td class="num">69.500 TL</td>
+            <td>Hiçbir resmi sözleşme olmadan kapora/komisyon ödendi; apartman adı/konumu paylaşılmadı ve iletişimsizlik yaşandı.</td>
+            <td><a href="https://www.sikayetvar.com/sahibinden/emlakci/kapora" target="_blank" rel="noopener noreferrer">İncele</a></td>
+          </tr>
+          <tr>
+            <td class="num">38</td>
+            <td>Reddit r/hukuk</td>
+            <td>Belirtilmemiş · 2025-09-16<br>Belirtilmemiş</td>
+            <td class="cat">Boş senet / teminat</td>
+            <td class="num">Depozito senetleri</td>
+            <td>Kira sözleşmesi sona ermesine rağmen depozito karşılığı verilen senetler iade edilmedi; icraya konulma riski doğdu.</td>
+            <td><a href="https://www.reddit.com/r/hukuk/comments/1nihjbd/senetlerimi_nas%C4%B1l_geri_alabilirim/" target="_blank" rel="noopener noreferrer">İncele</a></td>
+          </tr>
+          <tr>
+            <td class="num">39</td>
+            <td>Reddit r/Turkey</td>
+            <td>Belirtilmemiş · 2025-07-30<br>Belirtilmemiş</td>
+            <td class="cat">Giriş şartı / depozito</td>
+            <td class="num">USD + 18 sf Findeks</td>
+            <td>Ev sahibinin müstakbel kiracıdan dolar cinsinden depozito, 18 sayfalık Findeks raporu ve mülakat şartı koşması paylaşıldı.</td>
+            <td><a href="https://www.reddit.com/r/Turkey/comments/1mcc3y4/bir_ev_sahibinin_m%C3%BCstakbel_kirac%C4%B1s%C4%B1ndan_istedi%C4%9Fi/" target="_blank" rel="noopener noreferrer">İncele</a></td>
+          </tr>
+          <tr>
+            <td class="num">40</td>
+            <td>Google Haritalar</td>
+            <td>Anonim · ~2024-01<br>Eskişehir / Tepebaşı</td>
+            <td class="cat">Boş senet / apart</td>
+            <td class="num">1 yıllık ekstra senet</td>
+            <td>Eskişehir Apart 26'da Haziran çıkışında unutulan gelecek dönem senetleri nedeniyle kalınmayan günler için icra başlatıldı.</td>
+            <td><a href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x14cc15e964dda0c9:0x8b8a380663144d11?entry=gemini&utm_source=gemini&utm_campaign=gem-default" target="_blank" rel="noopener noreferrer">İncele</a></td>
+          </tr>
+
+          <!-- Taciz, Şiddet ve Çift Kira (3) -->
+          <tr>
+            <td class="num">41</td>
+            <td>Reddit r/hukuk</td>
+            <td>Belirtilmemiş · 2026-03-08<br>Belirtilmemiş</td>
+            <td class="cat">Taciz / mobbing</td>
+            <td class="num">Belirtilmemiş</td>
+            <td>Kiracıyı çıkarmak için yan dairenin psikiyatrik sorunlu birine verilip sürekli yüksek sesle mobbing uygulandığı bildirildi.</td>
+            <td><a href="https://www.reddit.com/r/hukuk/comments/1rnkz7m/evden_%C3%A7%C4%B1kartmak_i%C3%A7in_mobbing/" target="_blank" rel="noopener noreferrer">İncele</a></td>
+          </tr>
+          <tr>
+            <td class="num">42</td>
+            <td>Milliyet / İHA</td>
+            <td>Figen Ünlü · 2026-12-30<br>İstanbul / Esenyurt</td>
+            <td class="cat">Taciz / şiddet</td>
+            <td class="num">10.000 TL zam</td>
+            <td>Habersiz satılan evin yeni sahibinin 10.000 TL zam isteyip tehdit ettiği, kiracının emlakçı tarafından darp edildiği kameraya yansıdı.</td>
+            <td><a href="https://www.milliyet.com.tr/gundem/istanbulda-ev-sahibi-degisti-kabusu-basladi-kiraciya-dehseti-yasattilar-7834715" target="_blank" rel="noopener noreferrer">İncele</a></td>
+          </tr>
+          <tr>
+            <td class="num">43</td>
+            <td>Şikayetvar</td>
+            <td>Volkan · 2026-08-15<br>Bursa / Görükle</td>
+            <td class="cat">Çift kira / çıkış aidatı</td>
+            <td class="num">~45.000 TL talep</td>
+            <td>Özgel/Ader Mülk Yönetimi çıkış sonrası aidat, çift kira sistemi ve eski kusur bedeli istedi; bilirkişi yarısından azını belirledi.</td>
+            <td><a href="https://www.sikayetvar.com/ozgel-mulk-yonetimi/ader-mulk-yonetiminden-cikis-sonrasi-haksiz-aidat-cift-kira-ve-depozito-talebi" target="_blank" rel="noopener noreferrer">İncele</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Yargıtay içtihatları kiracı için yazılı delili hayati kılıyor</h2>
+    <p class="measure">Saha şikâyetleri ile yüksek mahkeme kararları yan yana okunduğunda en çarpıcı gerilim <strong>ispat yükü</strong>nde ortaya çıkıyor. Boş tarihli tahliye taahhütnamesi imzalayan kiracı, belgenin sonradan doldurulduğunu tanıkla değil kesin yazılı delille ispatlamak zorunda kalıyor; kira tespit davalarında ise 5 yıl sonunda emsal bedel üzerinden %5–%20 hak ve nesafet indirimi uygulanıyor.</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Konu</th>
+            <th>Daire ve Esas / Karar No</th>
+            <th>Temel Hukuki Sonuç</th>
+            <th>Kaynak</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="cat">Tahliye taahhütnamesi (aile konutu)</td>
+            <td class="num">3. HD · E. 2025/3374<br>K. 2025/4997 (2025)</td>
+            <td>Kiracı olmayan eşin sonradan yaptığı aile konutu bildirimi, daha önce verilmiş yazılı tahliye taahhüdünü geriye dönük geçersiz kılmaz; imzanın kiracıya ait olması yeterlidir.</td>
+            <td><a href="https://savun.av.tr/belge/yargitay-3-hukuk-2025-3374-e-2025-4997-k.pdf" target="_blank" rel="noopener noreferrer">PDF</a></td>
+          </tr>
+          <tr>
+            <td class="cat">Beyaza imza / sonradan doldurma</td>
+            <td class="num">Yargıtay* · E. 2022/8302<br>K. 2023/167 (2023)</td>
+            <td>Tarih boş bırakılarak imzalanan belgede kiraya verene doldurma yetkisi verilmiş sayılır; sonradan doldurma iddiası yalnızca kesin yazılı delille ispatlanabilir.</td>
+            <td><a href="https://alikemalsengul.av.tr/tahliye-taahhutnamesi-emsal-yargitay-kararlari/" target="_blank" rel="noopener noreferrer">Özet</a></td>
+          </tr>
+          <tr>
+            <td class="cat">Depozito / hor kullanma</td>
+            <td class="num">3. HD · E. 2025/4700<br>K. 2026/1598 (25.03.2026)</td>
+            <td>Depozito iadesi ve hor kullanma zararı uyuşmazlıklarında önceki bozma kararının kapsamı, inceleme sınırı ve miktardan temyiz reddi ayrımını düzenler.</td>
+            <td><a href="https://www.lexpera.com.tr/ictihat/yargitay/3-hukuk-dairesi-e-2025-4700-k-2026-1598-t-25-3-2026" target="_blank" rel="noopener noreferrer">Lexpera</a></td>
+          </tr>
+          <tr>
+            <td class="cat">Ayıplı kiralanan (bildirim)</td>
+            <td class="num">3. HD · E. 2025/233<br>K. 2025/5224 (04.11.2025)</td>
+            <td>Sonradan oluşan ayıplarda kiracı, bozukluğu kiraya verene bildirmek ve onarım için uygun süre tanımakla yükümlüdür (TBK m. 304–308).</td>
+            <td><a href="https://muhammetcoban.com/kira-hukuku/kiralananin-ayipli-olmasi/" target="_blank" rel="noopener noreferrer">Özet</a></td>
+          </tr>
+          <tr>
+            <td class="cat">Ayıplı kiralanan (ısıtma)</td>
+            <td class="num">17. HD · E. 2018/4596<br>K. 2020/5337 (08.10.2020)</td>
+            <td>Kalorifer tesisatı taşınmazın ayrılmaz unsuru olduğundan, ayıplı olmasından doğan zararlardan kiraya veren sorumludur.</td>
+            <td><a href="https://muhammetcoban.com/kira-hukuku/kiralananin-ayipli-olmasi/" target="_blank" rel="noopener noreferrer">Özet</a></td>
+          </tr>
+          <tr>
+            <td class="cat">Kira tespit davası (5 yıl)</td>
+            <td class="num">3. HD · E. 2025/3101<br>K. 2025/4808 (14.10.2025)</td>
+            <td>5 yıl dolmadan hâkim endeksle bağlıdır; 5 yıl sonunda emsal boş kira belirlenir ve hak/nesafet gereği %5–%20 eski kiracı indirimi yapılır (endeksin altına düşemez).</td>
+            <td><a href="https://www.lexpera.com.tr/ictihat/yargitay/3-hukuk-dairesi-e-2025-3101-k-2025-4808-t-14-10-2025" target="_blank" rel="noopener noreferrer">Lexpera</a></td>
+          </tr>
+          <tr>
+            <td class="cat">Emlakçı kapora / komisyon</td>
+            <td class="num">3. HD · E. 2025/4170<br>K. 2026/1348 (11.03.2026)</td>
+            <td>Yazılı simsarlık sözleşmesi olmaması tek başına her ödemenin iadesini sağlamaz; işin tamamlanıp tamamlanmadığı ayrıca değerlendirilir.</td>
+            <td><a href="https://www.avukatmetesahin.com/ictihat/yargitay-3-hukuk-dairesi-2025-4170-e-2026-1348-k-teslim-olmadan-alinan-emlakci-komisyonu" target="_blank" rel="noopener noreferrer">Özet</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size: 13px; color: var(--mute);">*Not: E. 2022/8302, K. 2023/167 kararının daire numarası kaynak kesitinde yer almadığından tahmin edilmemiştir. Lexpera üzerindeki bazı tam metinler abonelik duvarı arkasındadır.</p>
+  </section>
+
+  <section class="sec-band">
+    <h2>Akademik literatür yapısal dengesizliği doğruluyor</h2>
+    <p class="measure">DergiPark'ta yayımlanan güncel çalışmalar, sahada gözlemlenen tahliye baskısı, depozito erimesi ve kira tespiti uyuşmazlıklarının Türk Borçlar Kanunu'nun (TBK) koruyucu hükümleri ile ispat/uygulama pratikleri arasındaki açıktan kaynaklandığını ortaya koyuyor.</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Yazar(lar) ve Yıl</th>
+            <th>Çalışma Başlığı</th>
+            <th>Dergi / Yayın</th>
+            <th>Öne Çıkan Bulgu</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="num">Dalkıran &amp; Sezgin<br>2026</td>
+            <td><a href="https://dergipark.org.tr/tr/pub/gmcd/article/2040504" target="_blank" rel="noopener noreferrer">Barınma Krizi Bağlamında Kira Uyuşmazlıkları: Yargısal Boyutu ve Arabuluculuk Mekanizmasının Rolü</a></td>
+            <td>Ankara Üniv. Gayrimenkul Çalışmaları Dergisi</td>
+            <td>20 kira tespit ve 15 diğer dava dosyasını inceleyerek barınma krizinin yargısal ve arabuluculuk boyutunu analiz eder.</td>
+          </tr>
+          <tr>
+            <td class="num">İpek Sağlam<br>2023</td>
+            <td><a href="https://dergipark.org.tr/tr/pub/shd/article/1301413" target="_blank" rel="noopener noreferrer">Konut ve Çatılı İşyeri Kiralarında Yazılı Tahliye Taahhüdü ve Uygulamada Karşılaşılabilecek Sorunlar</a></td>
+            <td>Sakarya Üniv. Hukuk Fakültesi Dergisi, 11(1)</td>
+            <td>Beyaza imza taahhütnamelerin zam baskısı aracı olarak kullanıldığını ve senede karşı senetle ispat kuralının kiracıyı korumasız bıraktığını vurgular.</td>
+          </tr>
+          <tr>
+            <td class="num">Seda Öktem Çevik<br>2022</td>
+            <td><a href="https://dergipark.org.tr/tr/pub/deuhfd/article/1089397" target="_blank" rel="noopener noreferrer">TBK m. 344 Uyarınca Kira Bedelinin Belirlenmesine İlişkin Temel Esasların Değerlendirilmesi</a></td>
+            <td>Dokuz Eylül Üniv. Hukuk Fakültesi Dergisi</td>
+            <td>TÜFE (12 aylık ortalama) sınırını ve yenilenen dönemlerde kiracının korunması ile enflasyon dengesini değerlendirir.</td>
+          </tr>
+          <tr>
+            <td class="num">Murat Aydoğdu<br>(Yıl kesitte yok)</td>
+            <td><a href="https://dergipark.org.tr/tr/download/article-file/753748" target="_blank" rel="noopener noreferrer">Konut ve Çatılı İşyeri Kirası Sözleşmelerinde Kiracının Güvence Verme Borcu</a></td>
+            <td>DergiPark PDF</td>
+            <td>TBK m. 342 uyarınca depozitonun 3 aylık çıplak kira sınırı ve vadeli banka hesabına yatırılma zorunluluğunu ele alır.</td>
+          </tr>
+          <tr>
+            <td class="num">Yıldırım<br>2015</td>
+            <td><a href="https://dergipark.org.tr/tr/download/article-file/622594" target="_blank" rel="noopener noreferrer">Konut ve Çatılı İşyeri Kiralarında Kiracının Güvence Vermesi</a></td>
+            <td>Ankara Üniv. Hukuk Fakültesi Dergisi, 64(1)</td>
+            <td>TBK m. 342'nin emredici niteliğini ve para/kıymetli evrak dışındaki teminatların kapsam dışı kalışını inceler.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Veri kapsamı, erişim kısıtları ve pratik çıkarımlar</h2>
+    <div class="cols-2">
+      <div class="open-item">
+        <h3>Kayıt ve erişim kısıtları</h3>
+        <ul>
+          <li><strong>KiralıYorum:</strong> İstemci taraflı dinamik harita uygulaması nedeniyle tekil yorum metinleri arama motorunda dizinlenmemiş ve doğrudan yüklenemediği için vaka eklenememiştir.</li>
+          <li><strong>KiracıNotu:</strong> Ana sayfadaki 3 gerçek yorum önizlemesi alınmıştır; ancak platform isimleri gizlemekte, tarihleri önizlemede göstermemekte ve tam liste için üyelik istemektedir.</li>
+          <li><strong>X (Twitter) ve Ekşi Sözlük:</strong> Doğrudan <code>x.com</code> gönderileri ile <code>eksisozluk.com/entry</code> sayfaları arama dizininde dönmediğinden, sosyal medya kapsamı ulusal basına yansıyan (Milliyet/İHA, Mynet/DHA, Haberler.com) doğrulanmış gerçek vakalarla desteklenmiştir.</li>
+          <li><strong>Resmî ve tez dizinleri:</strong> Adalet Bakanlığı birincil bülteni ve YÖK Ulusal Tez Merkezi doğrudan taranamamış; 443.679 ve 127.676 sayıları birden fazla bağımsız haber kaynağından teyit edilmiştir.</li>
+        </ul>
+      </div>
+      <div class="open-item">
+        <h3>Kiracılar için dört somut korunma adımı</h3>
+        <ul>
+          <li><strong>Depozitoyu vadeli hesaba bağlayın:</strong> TBK m. 342 gereği 3 aylık çıplak kirayı aşmayan depozitonun ortak/vadeli banka hesabına yatırılması, çıkışta güncel değer erimesini ve iade reddini önler.</li>
+          <li><strong>Sözleşme öncesi tarihsiz belge imzalamayın:</strong> Boş tahliye taahhütnamesi veya ekstra dönem senedi, ispat yükünü kiracı aleyhine çevirir.</li>
+          <li><strong>Girişte ve ayıpta yazılı kayıt tutun:</strong> Rutubet, küf, çalışmayan petek veya hasarlar fotoğraf ve yazılı bildirimle (ihtar/e-posta) kayıt altına alınmalıdır.</li>
+          <li><strong>Kapora öncesi tapu ve yetki belgesi isteyin:</strong> Sözleşmesiz ve doğrulamasız şahsi IBAN transferleri (incelenen vakalarda 22.500–69.500 TL) iade sürecinde ağır mağduriyet doğurmaktadır.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Kaynaklar</h2>
+    <ol class="sources-list">
+      <li><a href="https://www.birgun.net/haber/barinma-krizi-derinlesiyor-kiralar-uctu-davalar-artti-672043" target="_blank" rel="noopener noreferrer">BirGün Gazetesi (27.11.2025) — Barınma krizi ve arabuluculuk verileri</a></li>
+      <li><a href="https://kisadalga.net/haber/ekonomi/kira-uyusmazliklari-nedeniyle-acilan-arabuluculuk-dosya-sayisi-500-bine-yaklasti-135433" target="_blank" rel="noopener noreferrer">Kısa Dalga (27.11.2025) — Arabuluculuk dosya sayıları</a></li>
+      <li><a href="https://www.memohaber.com/haber/kira-krizi-derinlesiyor-127-bin-tahliye-davasi-acildi-sosyal-konut-yetersizligi-tepki-cekiyor-77052" target="_blank" rel="noopener noreferrer">Memo Haber (13.10.2025) — 2024 yılı 127.676 tahliye davası</a></li>
+      <li><a href="https://www.sivaskizilirmak.net/haber/kiraci-ile-ev-sahibini-karsi-karsiya-getiren-sistem-degismeli" target="_blank" rel="noopener noreferrer">Sivas Kızılırmak (13.10.2025) — Tahliye ve icra verileri</a></li>
+      <li><a href="https://www.trthaber.com/haber/ekonomi/arabuluculuk-2026-yili-ucretleri-belli-oldu-929710.html" target="_blank" rel="noopener noreferrer">TRT Haber (26.12.2025) — 2026 arabuluculuk ücret tarifesi</a></li>
+      <li><a href="https://www.sikayetvar.com/depozito/emlak" target="_blank" rel="noopener noreferrer">Şikayetvar — Depozito ve Emlak Şikâyetleri</a></li>
+      <li><a href="https://www.sikayetvar.com/sahibinden/emlakci/kapora" target="_blank" rel="noopener noreferrer">Şikayetvar — Emlakçı Kapora Şikâyetleri</a></li>
+      <li><a href="https://www.sikayetvar.com/cumhurbaskanligi/kira-zammi" target="_blank" rel="noopener noreferrer">Şikayetvar — Fahiş Kira Zammı Şikâyetleri</a></li>
+      <li><a href="https://kiracinotu.com/" target="_blank" rel="noopener noreferrer">KiracıNotu — Gerçek Kiracı Deneyimleri Platformu</a></li>
+      <li><a href="https://www.milliyet.com.tr/gundem/istanbulda-ev-sahibi-degisti-kabusu-basladi-kiraciya-dehseti-yasattilar-7834715" target="_blank" rel="noopener noreferrer">Milliyet / İHA (30.12.2026) — Esenyurt kiracı vakası</a></li>
+      <li><a href="https://finans.mynet.com/haber/detay/emlak/boylesi-seytanin-aklina-gelmez-evi-kiralarken-tahliye-taahhutnamesini-de-imzalatmislar-yuksek-kira-talebi-karsilanmayinca-kapi-disari-etti/502973/" target="_blank" rel="noopener noreferrer">Mynet Finans / DHA (05.05.2025) — Antalya tahliye taahhütnamesi vakası</a></li>
+      <li><a href="https://www.haberler.com/ekonomi/evden-cikarttigi-kiracisinin-euro-cinsinden-15073741-haberi/" target="_blank" rel="noopener noreferrer">Haberler.com (12.07.2022) — Döviz depozito iadesi vakası</a></li>
+      <li><a href="https://savun.av.tr/belge/yargitay-3-hukuk-2025-3374-e-2025-4997-k.pdf" target="_blank" rel="noopener noreferrer">Yargıtay 3. HD, E. 2025/3374, K. 2025/4997</a></li>
+      <li><a href="https://www.lexpera.com.tr/ictihat/yargitay/3-hukuk-dairesi-e-2025-3101-k-2025-4808-t-14-10-2025" target="_blank" rel="noopener noreferrer">Yargıtay 3. HD, E. 2025/3101, K. 2025/4808</a></li>
+      <li><a href="https://dergipark.org.tr/tr/pub/gmcd/article/2040504" target="_blank" rel="noopener noreferrer">Dalkıran &amp; Sezgin (2026) — DergiPark</a></li>
+      <li><a href="https://dergipark.org.tr/tr/pub/shd/article/1301413" target="_blank" rel="noopener noreferrer">İpek Sağlam (2023) — Sakarya Üniv. Hukuk Fakültesi Dergisi</a></li>
+      <li><a href="https://dergipark.org.tr/tr/pub/deuhfd/article/1089397" target="_blank" rel="noopener noreferrer">Seda Öktem Çevik (2022) — DEÜHFD</a></li>
+    </ol>
+  </section>
+
+</main>
+</body>
+</html>
